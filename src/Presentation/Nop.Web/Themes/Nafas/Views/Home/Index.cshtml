@@ -1,0 +1,64 @@
+@using Nop.Core
+@inject IWorkContext workContext
+@{
+    Layout = "_ColumnsOne";
+    var ar = (await workContext.GetWorkingLanguageAsync()).Rtl;
+    NopHtml.AppendPageCssClassParts("html-home-page");
+}
+<div class="page home-page nafas-home">
+    <section class="iris" aria-labelledby="hero-title">
+        <img src="~/Themes/Nafas/Content/images/iris.png" asp-append-version="true" width="1983" height="793" alt="" fetchpriority="high"/>
+        <div class="iris-copy">
+            <div class="abaq-sign" aria-hidden="true">✧</div><h1 id="hero-title">@(ar ? "قهوةٌ تليق بمزاجك،" : "Your roast.")<br/> <span>@(ar ? "ونكهةٌ تبقى." : "Your ritual.")</span></h1>
+            <p>@(ar ? "من محاصيل الفلتر الفاكهية إلى الإسبريسو الغني والقهوة العربية الأصيلة، اكتشف اختيارك بين أربع مجموعات." : "From vibrant filter roasts to rich espresso and authentic Arabic coffee, explore four curated collections.")</p>
+            <div class="hero-actions"><a class="nafas-button" href="/coffee">@(ar ? "تسوّق القهوة" : "Shop coffee")</a><a class="nafas-text-link" href="#fragrance-finder">@(ar ? "ساعدني أختار" : "Help me choose")</a></div>
+        </div>
+    </section>
+    <div class="abaq-break seal" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="29"/><path d="M32 10Q34 30 52 32Q34 34 32 54Q30 34 12 32Q30 30 32 10Z"/><path d="M18 18L25 25M39 39L46 46M46 18L39 25M25 39L18 46"/></svg></div>
+    <nav class="abaq-benefits" aria-label="@(ar?"خدمات مَذاق":"MAZAAQ services")">
+        <a href="/shippinginfo"><svg viewBox="0 0 32 32"><path d="M3 23V7H19V23H11M19 12H24L29 18V23H27M19 23H21M4 13H12M4 17H9"/><circle cx="8" cy="24" r="3"/><circle cx="24" cy="24" r="3"/></svg>@(ar?"التوصيل داخل الأردن":"Jordan delivery")</a>
+        <a href="#fragrance-finder"><svg viewBox="0 0 32 32"><path d="M13 4Q14 15 24 17Q14 19 13 30Q11 19 2 17Q11 15 13 4ZM24 2L25 7L30 8L25 10L24 15L22 10L17 8L22 7Z"/></svg>@(ar?"اختيار قهوة تناسبك":"Personal recommendations")</a>
+        <a href="/filter-coffee"><svg viewBox="0 0 32 32"><rect x="6" y="11" width="20" height="18" rx="4"/><path d="M12 11V7H10V3H22V7H20V11M10 18H22M12 22H20"/></svg>@(ar?"محاصيل الفلتر":"Filter roasts")</a>
+        <a href="/espresso-beans"><svg viewBox="0 0 32 32"><path d="M16 27C2 25 3 11 3 11Q16 12 16 27ZM16 27C30 25 29 11 29 11Q16 12 16 27ZM10 13Q11 7 16 3Q21 7 22 13"/></svg>@(ar?"محاصيل الإسبريسو":"Espresso beans")</a>
+    </nav>
+    <div class="abaq-break bloom" aria-hidden="true"><svg viewBox="0 0 128 52"><path d="M64 44Q44 27 64 5Q84 27 64 44ZM64 44Q41 43 38 16Q55 20 57 30M64 44Q87 43 90 16Q73 20 71 30M56 43Q35 44 21 30Q36 29 44 34M72 43Q93 44 107 30Q92 29 84 34"/><circle cx="12" cy="26" r="2"/><circle cx="116" cy="26" r="2"/></svg></div>
+    <section class="nafas-collections" id="collections" aria-labelledby="collection-title">
+        <div class="nafas-section-heading"><div><h2 id="collection-title">@(ar ? "أقسام القهوة" : "Coffee collections")</h2></div><span>@(ar ? "١٥ منتجًا في كل مجموعة" : "15 selections in every collection")</span></div>
+        <div class="collection-grid">
+            <a class="collection-card woody" href="/filter-coffee"><div class="collection-image"><img src="~/Themes/Nafas/Content/images/perfumes/mazaq-filter-1.jpg" asp-append-version="true" alt="Filter coffee" loading="lazy" width="300" height="330" /></div><div class="collection-caption"><div><h3>@(ar ? "قهوة الفلتر" : "Filter coffee")</h3><p>@(ar ? "إيحاءات فاكهية ونقاء عالٍ" : "Bright, floral, and clean.")</p></div></div></a>
+            <a class="collection-card floral" href="/espresso-beans"><div class="collection-image"><img src="~/Themes/Nafas/Content/images/perfumes/mazaq-espresso-1.jpg" asp-append-version="true" alt="Espresso beans" loading="lazy" width="300" height="330" /></div><div class="collection-caption"><div><h3>@(ar ? "محاصيل الإسبريسو" : "Espresso beans")</h3><p>@(ar ? "قوام غني وشوكولاتة داكنة" : "Rich body and cocoa depth.")</p></div></div></a>
+            <a class="collection-card fresh" href="/arabic-coffee"><div class="collection-image"><img src="~/Themes/Nafas/Content/images/perfumes/mazaq-arabic-1.jpg" asp-append-version="true" alt="Arabic coffee" loading="lazy" width="300" height="330" /></div><div class="collection-caption"><div><h3>@(ar ? "القهوة العربية" : "Arabic coffee")</h3><p>@(ar ? "أصالة الهيل والزعفران" : "Cardamom warmth & heritage.")</p></div></div></a>
+            <a class="collection-card amber" href="/brewing-gear"><div class="collection-image"><img src="~/Themes/Nafas/Content/images/perfumes/mazaq-gear-1.jpg" asp-append-version="true" alt="Brewing gear" loading="lazy" width="300" height="330" /></div><div class="collection-caption"><div><h3>@(ar ? "أدوات التحضير" : "Brewing gear")</h3><p>@(ar ? "دقة التحضير في منزلك" : "Crafted for home brewing.")</p></div></div></a>
+        </div>
+    </section>
+    <div class="abaq-break trail" aria-hidden="true"><svg viewBox="0 0 220 48"><path d="M1 24C49 22 79 56 110 24S173 18 219 24M1 24C49 26 79 -8 110 24S173 30 219 24"/><path class="foil" d="M110 16L117 24L110 32L103 24Z"/></svg></div>
+    <section class="abaq-how" id="how-it-works" aria-labelledby="how-title">
+      <h2 id="how-title">@(ar?"كيف تختار قهوتك؟":"How it works")</h2>
+      <ol>
+        <li><a href="#collections"><b>01</b><h3>@(ar?"استكشف المحاصيل":"Explore the roasts")</h3><p>@(ar?"ابدأ بطريقة التحضير التي تفضلها، من الفلتر الخفيف إلى الإسبريسو الغني.":"Start with your brew style, from bright filter roasts to rich espresso.")</p></a></li>
+        <li><a href="#fragrance-finder"><b>02</b><h3>@(ar?"احكِ لنا عن ذوقك":"Tell us your taste")</h3><p>@(ar?"صف الإيحاءات والميزانية ليقترح مستشار مَذاق محاصيل تناسبك.":"Share your flavor notes and budget for personal recommendations.")</p></a></li>
+        <li><a href="/coffee"><b>03</b><h3>@(ar?"اختَر واطلب":"Choose your coffee")</h3><p>@(ar?"قارن الإيحاءات والأسعار، ثم أضف محصولك للسلة واختر عنوان التوصيل.":"Compare notes and prices, add your pick to the bag and enter your delivery address.")</p></a></li>
+      </ol>
+    </section>
+    <div class="abaq-break jewel" aria-hidden="true"><svg viewBox="0 0 114 44"><path d="M57 3L76 22L57 41L38 22ZM57 3L64 22L57 41L50 22ZM38 22H76M22 15L29 22L22 29L15 22ZM92 15L99 22L92 29L85 22Z"/><circle cx="4" cy="22" r="2"/><circle cx="110" cy="22" r="2"/></svg></div>
+    <section class="nafas-featured" aria-label="@(ar ? "اختيارات مَذاق" : "The MAZAAQ selection")">
+        <div class="nafas-section-heading"><div><p>@(ar ? "تعرّف عليها عن قرب" : "Worth getting to know")</p><h2>@(ar ? "من اختيارات مَذاق" : "The MAZAAQ selection")</h2></div><a class="nafas-text-link" href="/coffee">@(ar ? "تصفح القهوة" : "Browse coffee") </a></div>
+        @await Component.InvokeAsync(typeof(HomepageProductsViewComponent))
+    </section>
+    <div class="abaq-break drop" aria-hidden="true"><svg viewBox="0 0 96 60"><path d="M48 4C46 17 34 25 34 36A14 14 0 0 0 62 36C62 25 50 17 48 4ZM40 34Q39 42 46 44M25 26Q11 28 4 21M71 26Q85 28 92 21M25 33Q16 37 10 34M71 33Q80 37 86 34"/></svg></div>
+    @{ await Html.RenderPartialAsync("_NafasFinder"); }
+    <div class="abaq-break branches" aria-hidden="true"><svg viewBox="0 0 210 54"><path d="M1 27Q50 12 94 34M209 27Q160 12 116 34M35 22Q22 5 12 12Q21 21 35 22ZM65 24Q50 4 39 9Q47 21 65 24ZM51 22Q27 23 21 38Q37 37 51 22ZM80 29Q61 26 51 42Q69 43 80 29ZM175 22Q188 5 198 12Q189 21 175 22ZM145 24Q160 4 171 9Q163 21 145 24ZM159 22Q183 23 189 38Q173 37 159 22ZM130 29Q149 26 159 42Q141 43 130 29Z"/><path class="foil" d="M105 9Q107 25 119 27Q107 29 105 45Q103 29 91 27Q103 25 105 9Z"/></svg></div>
+    <section class="abaq-story" aria-labelledby="story-title">
+        <div class="story-portrait" aria-hidden="true">
+            <svg class="story-sprig" viewBox="0 0 190 320"><g fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 312Q155 245 104 74M55 281Q70 203 13 157Q11 224 55 281ZM55 281Q47 218 13 157M93 229Q111 167 49 114Q45 178 93 229ZM93 229Q81 154 49 114M110 182Q169 155 174 83Q118 106 110 182ZM110 182Q135 114 174 83M76 265Q151 253 182 180Q112 192 76 265ZM76 265Q130 212 182 180M104 75Q68 45 90 6Q126 36 104 75ZM104 75L90 6M105 76Q114 32 154 25Q145 67 105 76ZM104 75Q51 80 35 38Q77 39 104 75Z"/></g></svg>
+            <img src="~/Themes/Nafas/Content/images/abaq-login.png" asp-append-version="true" loading="lazy" alt="" />
+        </div>
+        <div class="story-copy">
+            <div class="story-kicker"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2Q10 12 20 20Q30 12 20 2ZM38 20Q28 10 20 20Q28 30 38 20ZM20 38Q10 28 20 20Q30 28 20 38ZM2 20Q12 10 20 20Q12 30 2 20Z"/></svg>@(ar ? "حكاية مَذاق" : "Our story")</div>
+            <h2 id="story-title">@(ar ? "قهوةٌ تُحمص بعناية،" : "Roasted with care,") <em>@(ar ? "لتصنع يومك." : "for your daily ritual.")</em></h2>
+            <p>@(ar ? "كوب قهوة واحد كفيل بتغيير مزاج الصباح. في مَذاق، ننتقي محاصيل مختصة ونقرب لك الاختيار الأنسب لذوقك." : "A great cup of coffee sets the tone for the entire day. At MAZAAQ, we curate specialty roasts to match your taste.")</p>
+            <a class="nafas-button" href="/about-us">@(ar ? "تعرّف على مَذاق" : "About MAZAAQ")</a>
+        </div>
+    </section>
+</div>
+

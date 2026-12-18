@@ -1,0 +1,9 @@
+@model IEnumerable<ProductOverviewModel>
+@using Nop.Core
+@inject IWorkContext workContext
+@{
+    Layout = "_ColumnsOne";
+    var ar = (await workContext.GetWorkingLanguageAsync()).Rtl;
+    NopHtml.AddTitleParts(ar ? "كل القهوة" : "All coffee");
+}
+@await Html.PartialAsync("_AbaqCollection", Model)

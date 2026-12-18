@@ -1,0 +1,15 @@
+@model IEnumerable<ProductOverviewModel>
+@using Nop.Core
+@inject IWorkContext workContext
+@{
+    Layout = "_ColumnsOne";
+    var ar = (await workContext.GetWorkingLanguageAsync()).Rtl;
+    NopHtml.AddTitleParts(ar ? "كل العطور" : "All fragrances");
+}
+<div class="page category-page">
+    <div class="page-title"><h1>@(ar ? "اكتشف مجموعة نَفَس" : "Discover the NAFAS collection")</h1></div>
+    <div class="nafas-family-links"><a href="/woody-perfumes">@(ar ? "خشبية" : "Woody")</a><a href="/floral-perfumes">@(ar ? "زهرية" : "Floral")</a><a href="/fresh-perfumes">@(ar ? "منعشة" : "Fresh")</a><a href="/amber-perfumes">@(ar ? "شرقية وعنبرية" : "Amber & oriental")</a><a href="/fragrance-finder">@(ar ? "ساعدني أختار" : "Help me choose")</a></div>
+    <div class="page-body"><div class="product-grid"><div class="item-grid">
+        @foreach (var product in Model) { <div class="item-box">@await Html.PartialAsync("_ProductBox", product)</div> }
+    </div></div></div>
+</div>

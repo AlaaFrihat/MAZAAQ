@@ -1,0 +1,37 @@
+@inject Nop.Core.IWorkContext workContext
+@{var ar = (await workContext.GetWorkingLanguageAsync()).Rtl;}
+<aside class="abaq-chat" data-ar="@(ar?"yes":"no")">
+    <button type="button" class="abaq-launch" aria-expanded="false" aria-controls="abaq-dialog">
+        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 18a9 9 0 1 1 5 3l-7 1Z"/><path d="M8 10h8M8 14h5"/></svg>
+        @(ar?"مستشار مَذاق":"MAZAAQ chat")
+    </button>
+    <div class="abaq-hello" hidden><button type="button" aria-label="@(ar?"إغلاق":"Dismiss")">×</button>@(ar?"أهلًا فيك بمَذاق! أساعدك تختار قهوتك؟":"Welcome to MAZAAQ! Need help picking your coffee?")</div>
+    <div class="scent-shade" hidden></div>
+    <section id="abaq-dialog" hidden role="dialog" aria-modal="true" aria-label="@(ar?"مستشار القهوة الذكي":"Coffee assistant")">
+        <div class="chat-heading">
+            <strong dir="ltr">MAZAAQ.</strong>
+            <div>@(ar?"مستشار القهوة الذكي":"Coffee assistant")<small>@(ar?"خبيرك لاختيار قهوة تليق بمزاجك":"Your personal guide to specialty coffee")</small></div>
+            <button type="button" aria-label="@(ar?"تصغير":"Minimize")">−</button>
+            <button type="button" aria-label="@(ar?"إغلاق":"Close")">×</button>
+        </div>
+        <div role="log" aria-live="polite">
+            <div class="scent-day">@(ar?"اليوم":"Today")</div>
+            <p>@(ar?"مرحبًا بك في مَذاق 👋":"Welcome to MAZAAQ 👋")<br/>@(ar?"أنا مستشار القهوة الذكي. كيف أقدر أساعدك؟":"I’m your coffee assistant. How can I help?")</p>
+            <div class="chat-topics">
+                <button data-topic="learn"><svg viewBox="0 0 24 24"><path d="M9 4Q10 11 16 12Q10 13 9 20Q8 13 2 12Q8 11 9 4ZM18 1L19 5L23 6L19 7L18 11L17 7L13 6L17 5Z"/></svg>@(ar?"تعرّف على المحاصيل":"Explore roasts")</button>
+                <button data-topic="pick"><svg viewBox="0 0 24 24"><rect x="5" y="9" width="14" height="13" rx="4"/><path d="M10 9V5H8V2H16V5H14V9M19 3H22M19 6L22 7M9 15H15"/></svg>@(ar?"اختيار قهوة تناسبك":"Find my coffee")</button>
+                <button data-topic="compare"><svg viewBox="0 0 24 24"><path d="M12 2V21M6 21H18M3 6H21M5 6L1 15Q5 20 9 15ZM19 6L15 15Q19 20 23 15Z"/></svg>@(ar?"مقارنة محاصيل":"Compare coffees")</button>
+                <button data-topic="gift"><svg viewBox="0 0 24 24"><path d="M3 11V22H21V11M2 7H22V11H2ZM12 22V7C0 7 7 -4 12 7C17 -4 24 7 12 7"/></svg>@(ar?"اقتراح هدية":"Gift ideas")</button>
+            </div>
+            <small class="scent-hint">@(ar?"اختر موضوعًا أو اكتب سؤالك مباشرةً ✨":"Choose a topic or type your question ✨")</small>
+        </div>
+        <form action="/nafas/recommend" method="post">
+            @Html.AntiForgeryToken()
+            <input type="hidden" name="chat" value="true"/>
+            <input name="query" maxlength="500" required autocomplete="off" dir="auto" aria-label="@(ar?"رسالتك":"Message")" placeholder="@(ar?"اكتب رسالتك هنا…":"Write a message…")"/>
+            <button type="submit" aria-label="@(ar?"إرسال":"Send")"><svg viewBox="0 0 24 24"><path d="M3 10L21 3L14 21L11 13ZM11 13L21 3"/></svg></button>
+        </form>
+    </section>
+</aside>
+<script src="~/Themes/Nafas/Content/js/abaq-chat.js" asp-location="Footer" asp-exclude-from-bundle="true"></script>
+

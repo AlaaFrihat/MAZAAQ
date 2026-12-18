@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PluginPath>$(MSBuildProjectDirectory)/../../Presentation/Nop.Web/Plugins/Payments.NafasSandbox/</PluginPath>
+
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Update="plugin.json" CopyToOutputDirectory="PreserveNewest" />
+    <ProjectReference Include="../../Presentation/Nop.Web/Nop.Web.csproj" Private="false"/>
+  </ItemGroup>
+  <Target Name="DeploySandbox" AfterTargets="Build">
+    <Copy SourceFiles="$(TargetPath);$(MSBuildProjectDirectory)/plugin.json" DestinationFolder="$(PluginPath)" SkipUnchangedFiles="true"/>
+  </Target>
+</Project>

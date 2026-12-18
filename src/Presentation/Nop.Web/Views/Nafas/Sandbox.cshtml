@@ -1,0 +1,62 @@
+@using Nop.Web.Controllers
+@inject Nop.Core.IWorkContext Work
+@model Nop.Core.Domain.Orders.Order
+@{
+    Layout = "_ColumnsOne";
+    var ar = (await Work.GetWorkingLanguageAsync()).Rtl;
+    NopHtml.AppendPageCssClassParts("html-sandbox-page");
+    NopHtml.AddTitleParts(ar ? "الدفع التجريبي عبر PayPal" : "PayPal test checkout");
+    var approved = ViewBag.Approved == true;
+    var cancelled = ViewBag.Cancelled == true;
+}
+<div class="page abaq-payment-page">
+    @await Html.PartialAsync("_AbaqSteps", 1)
+    <header class="abaq-checkout-intro">
+        <div><h1>@(approved ? (ar ? "باقي تأكيدك الأخير." : "One final confirmation.") : (ar ? "اختيارك صار أقرب." : "Your fragrance is almost yours."))</h1>
+        <p>@(ar ? "راجع المبلغ وأكمل الدفع التجريبي لطلبك من مَذاق." : "Review your total and complete the test payment for your MAZAAQ order.")</p></div>
+    </header>
+    <div class="abaq-payment-layout">
+        <section class="abaq-payment-sheet" aria-labelledby="payment-title">
+            <div class="abaq-payment-sheet-top"><span class="abaq-paypal-wordmark" lang="en" dir="ltr">PayPal <small>Sandbox</small></span><span class="abaq-payment-badge">@(ar ? "دفع تجريبي" : "Test payment")</span></div>
+            <h2 id="payment-title">@(approved ? (ar ? "راجع ثم أكّد الدفع" : "Review and confirm") : (ar ? "أكمل باستخدام PayPal" : "Continue with PayPal"))</h2>
+            <p class="abaq-payment-lead">@(ar ? "طلب مَذاق" : "MAZAAQ order") <bdi>#@Model.CustomOrderNumber</bdi></p>
+            @if (cancelled) { <div class="abaq-payment-notice is-cancelled" role="status">@(ar ? "ألغيت خطوة PayPal. طلبك محفوظ وبانتظار الدفع، ويمكنك المحاولة مجددًا." : "You cancelled the PayPal step. Your order is saved and awaiting payment. You can try again.")</div> }
+            @if (approved) { <div class="abaq-payment-notice" role="status">@(ar ? "رجعت من PayPal. اضغط تأكيد الدفع التجريبي لإتمام العملية وتحديث حالة طلبك." : "You are back from PayPal. Confirm the test payment to complete it and update your order.")</div> }
+            <dl class="abaq-payment-totals">
+                <div><dt>@(ar ? "إجمالي طلبك" : "Order total")</dt><dd><bdi>@Model.OrderTotal.ToString("F3") JOD</bdi></dd></div>
+                <div class="abaq-payment-due"><dt>@(ar ? "المبلغ التجريبي عبر PayPal" : "PayPal test amount")</dt><dd><bdi>@NafasSandboxController.Dollars(Model.OrderTotal) <small>USD</small></bdi></dd></div>
+            </dl>
+            <p class="abaq-payment-rate">@(ar ? "للتجربة، يُحتسب كل دينار بسعر ثابت يعادل 1.41 دولار. المبلغ أعلاه هو الذي سيظهر في PayPal." : "For this demo, each JOD is converted at a fixed rate of 1.41 USD. PayPal will display the amount above.")</p>
+            <form method="post" action="/nafas/paypal/@Model.Id" class="abaq-payment-action">
+                @Html.AntiForgeryToken()
+                @if (approved) { <input type="hidden" name="token" value="@Model.AuthorizationTransactionId" /> }
+                <button class="nafas-button" type="submit">@(approved ? (ar ? "تأكيد الدفع التجريبي" : "Confirm test payment") : (ar ? "المتابعة إلى PayPal" : "Continue to PayPal"))</button>
+                <span class="abaq-payment-loading" role="status" hidden>@(ar ? "جارٍ الاتصال بـ PayPal، لحظة من فضلك…" : "Connecting to PayPal, please wait…")</span>
+            </form>
+            <a class="abaq-payment-return" href="/orderdetails/@Model.Id">@(ar ? "العودة إلى تفاصيل الطلب" : "Back to order details")</a>
+        </section>
+        <aside class="abaq-payment-guide" aria-labelledby="payment-guide-title">
+            <span class="abaq-payment-seal" aria-hidden="true">✧</span>
+            <h2 id="payment-guide-title">@(ar ? "واضحة، خطوة بخطوة." : "Clear at every step.")</h2>
+            <ol>
+                <li><span>1</span><div><h3>@(ar ? "راجع المبلغ" : "Review the total")</h3><p>@(ar ? "طلبك بالدينار، ومقابله التجريبي بالدولار ظاهر أمامك." : "Your JOD order total and its demo USD equivalent are shown here.")</p></div></li>
+                <li><span>2</span><div><h3>@(ar ? "وافق عبر PayPal" : "Approve with PayPal")</h3><p>@(ar ? "استخدم حساب المشتري الشخصي التجريبي من Sandbox Accounts." : "Use the personal test buyer from your Sandbox Accounts.")</p></div></li>
+                <li><span>3</span><div><h3>@(ar ? "أكّد واستلم فاتورتك" : "Confirm and get your invoice")</h3><p>@(ar ? "عند رجوعك، أكّد الدفع، ثم حمّل الفاتورة من تفاصيل الطلب." : "On your return, confirm the payment, then download your invoice from the order details.")</p></div></li>
+            </ol>
+            <p class="abaq-payment-demo">@(ar ? "هذه تجربة دراسية عبر PayPal Sandbox. لا يتم خصم أموال حقيقية." : "An educational PayPal Sandbox checkout. No real money is charged.")</p>
+        </aside>
+    </div>
+</div>
+<script asp-location="Footer">
+    document.querySelector('.abaq-payment-action').addEventListener('submit', function () {
+        this.querySelector('button').disabled = true;
+        this.querySelector('.abaq-payment-loading').hidden = false;
+        this.setAttribute('aria-busy', 'true');
+    });
+    window.addEventListener('pageshow', function () {
+        const form = document.querySelector('.abaq-payment-action');
+        form.querySelector('button').disabled = false;
+        form.querySelector('.abaq-payment-loading').hidden = true;
+        form.removeAttribute('aria-busy');
+    });
+</script>

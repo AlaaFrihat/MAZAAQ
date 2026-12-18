@@ -1,0 +1,19 @@
+@using Nop.Core
+@inject IWorkContext workContext
+@{ var ar = (await workContext.GetWorkingLanguageAsync()).Rtl; }
+<section class="nafas-finder" id="fragrance-finder" aria-labelledby="finder-title" data-language="@(ar ? "ar" : "en")">
+    <div class="finder-intro"><span class="finder-symbol" aria-hidden="true">✧</span><p>@(ar ? "مستشار مَذاق الذكي" : "Your AI coffee finder")</p><h2 id="finder-title">@(ar ? "احكِ لنا عن ذوقك.\nونقرّب لك المحصول." : "Tell us what you crave.\nFind your ideal roast.")</h2><p>@(ar ? "صف النكهات أو طريقة التحضير التي تحبّها. مستشارنا يقارن تفضيلاتك بمنتجات المتجر ليقترح الأقرب إلك." : "Describe the flavor notes, roast level or brewing method you have in mind. Our assistant compares your preferences with our catalog.")</p><span class="finder-privacy">@(ar ? "تفضيلاتك تُعالج محليًا على جهاز المتجر." : "Your preferences are processed locally on the store computer.")</span></div>
+    <div class="finder-interaction">
+        <form class="finder-form" action="/nafas/recommend" method="post">
+            @Html.AntiForgeryToken()
+            <label for="scent-query">@(ar ? "شو القهوة اللي بتدور عليها؟" : "What does your next cup feel like?")</label>
+            <textarea id="scent-query" name="query" rows="3" minlength="3" maxlength="500" required placeholder="@(ar ? "مثلًا: قهوة فلتر بنكهة توت وحموضة لطيفة للـ V60، أو إسبريسو بطعم شوكولاتة وكراميل…" : "For example: a fruity filter coffee with berry notes for V60, or a rich chocolatey espresso…")"></textarea>
+            <div class="finder-fields"><div><label for="scent-budget">@(ar ? "أعلى ميزانية (دينار)" : "Maximum budget (JOD)")</label><input id="scent-budget" name="budget" type="number" min="1" max="10000" step="0.001" placeholder="@(ar ? "اختياري" : "Optional")" /></div><div><label for="scent-family">@(ar ? "القسم" : "Category")</label><select id="scent-family" name="category"><option value="">@(ar ? "كل الأقسام" : "Any category")</option><option value="filter-coffee">@(ar ? "قهوة الفلتر" : "Filter coffee")</option><option value="espresso-beans">@(ar ? "محاصيل الإسبريسو" : "Espresso beans")</option><option value="arabic-coffee">@(ar ? "القهوة العربية" : "Arabic coffee")</option><option value="brewing-gear">@(ar ? "أدوات التحضير" : "Brewing gear")</option></select></div></div>
+            <button class="nafas-button" type="submit">@(ar ? "اقترح لي قهوة" : "Find my coffee")</button>
+            <p class="finder-status" role="status" aria-live="polite"></p>
+        </form>
+        <div class="finder-results" aria-live="polite"></div>
+        <noscript><p>@(ar ? "فعّل JavaScript لاستخدام مستشار القهوة، أو تصفّح المجموعات من القائمة." : "Enable JavaScript to use the coffee finder, or browse the collections from the navigation.")</p></noscript>
+    </div>
+</section>
+<script src="~/Themes/Nafas/Content/js/nafas.js" asp-location="Footer" asp-exclude-from-bundle="true"></script>

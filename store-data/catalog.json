@@ -1,0 +1,1208 @@
+{
+  "categories": [
+    {
+      "slug": "filter-coffee",
+      "name": "Filter coffee",
+      "ar": "قهوة الفلتر",
+      "notes": "إيحاءات فاكهية وزهرية وحموضة متوازنة",
+      "en": "Bright, floral, and fruity pour-over roasts"
+    },
+    {
+      "slug": "espresso-beans",
+      "name": "Espresso beans",
+      "ar": "محاصيل الإسبريسو",
+      "notes": "قوام غني وشوكولاتة داكنة وكراميل",
+      "en": "Rich body, dark chocolate, and caramel notes"
+    },
+    {
+      "slug": "arabic-coffee",
+      "name": "Arabic coffee",
+      "ar": "القهوة العربية",
+      "notes": "بن أشقر محمص مع الهيل والزعفران",
+      "en": "Lightly roasted traditional qahwa with cardamom and saffron"
+    },
+    {
+      "slug": "brewing-gear",
+      "name": "Brewing gear",
+      "ar": "أدوات التحضير",
+      "notes": "أدوات التقطير والطحن والموازين الدقيقة",
+      "en": "Precision drippers, kettles, grinders, and scales"
+    }
+  ],
+  "products": [
+    {
+      "sku": "MAZAAQ-001",
+      "name": "MAZAAQ Ethiopia Yirgacheffe",
+      "brand": "Ethiopia",
+      "category": "filter-coffee",
+      "categoryIndex": 0,
+      "gender": "Light",
+      "family": "FILTER",
+      "subfamily": "LIGHT",
+      "notes": [
+        "Blueberry",
+        "Jasmine",
+        "Bergamot"
+      ],
+      "year": "2026",
+      "price": 11.5,
+      "image": "images/mazaq-filter-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Ethiopia Yirgacheffe, a specialty selection from Ethiopia (Light). Key highlights: Blueberry, Jasmine, Bergamot.",
+      "descriptionAr": "اكتشف MAZAAQ Ethiopia Yirgacheffe من مَذاق (Light). أبرز الإيحاءات والمواصفات: التوت الأزرق، الياسمين، البرغموت."
+    },
+    {
+      "sku": "MAZAAQ-002",
+      "name": "MAZAAQ Ethiopia Guji Natural",
+      "brand": "Ethiopia",
+      "category": "filter-coffee",
+      "categoryIndex": 0,
+      "gender": "Light",
+      "family": "FILTER",
+      "subfamily": "LIGHT",
+      "notes": [
+        "Strawberry",
+        "Peach",
+        "Honey"
+      ],
+      "year": "2026",
+      "price": 12,
+      "image": "images/mazaq-filter-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Ethiopia Guji Natural, a specialty selection from Ethiopia (Light). Key highlights: Strawberry, Peach, Honey.",
+      "descriptionAr": "اكتشف MAZAAQ Ethiopia Guji Natural من مَذاق (Light). أبرز الإيحاءات والمواصفات: الفراولة، الخوخ، العسل."
+    },
+    {
+      "sku": "MAZAAQ-003",
+      "name": "MAZAAQ Colombia Huila Pink Bourbon",
+      "brand": "Colombia",
+      "category": "filter-coffee",
+      "categoryIndex": 0,
+      "gender": "Light-Medium",
+      "family": "FILTER",
+      "subfamily": "LIGHT-MEDIUM",
+      "notes": [
+        "Citrus",
+        "Peach",
+        "Caramel"
+      ],
+      "year": "2026",
+      "price": 13.5,
+      "image": "images/mazaq-filter-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Colombia Huila Pink Bourbon, a specialty selection from Colombia (Light-Medium). Key highlights: Citrus, Peach, Caramel.",
+      "descriptionAr": "اكتشف MAZAAQ Colombia Huila Pink Bourbon من مَذاق (Light-Medium). أبرز الإيحاءات والمواصفات: الحمضيات، الخوخ، الكراميل."
+    },
+    {
+      "sku": "MAZAAQ-004",
+      "name": "MAZAAQ Kenya AA Nyeri",
+      "brand": "Kenya",
+      "category": "filter-coffee",
+      "categoryIndex": 0,
+      "gender": "Light",
+      "family": "FILTER",
+      "subfamily": "LIGHT",
+      "notes": [
+        "Blueberry",
+        "Citrus",
+        "Honey"
+      ],
+      "year": "2026",
+      "price": 14,
+      "image": "images/mazaq-filter-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Kenya AA Nyeri, a specialty selection from Kenya (Light). Key highlights: Blueberry, Citrus, Honey.",
+      "descriptionAr": "اكتشف MAZAAQ Kenya AA Nyeri من مَذاق (Light). أبرز الإيحاءات والمواصفات: التوت الأزرق، الحمضيات، العسل."
+    },
+    {
+      "sku": "MAZAAQ-005",
+      "name": "MAZAAQ Costa Rica Tarrazu Honey",
+      "brand": "Costa Rica",
+      "category": "filter-coffee",
+      "categoryIndex": 0,
+      "gender": "Medium",
+      "family": "FILTER",
+      "subfamily": "MEDIUM",
+      "notes": [
+        "Honey",
+        "Peach",
+        "Caramel"
+      ],
+      "year": "2026",
+      "price": 12.5,
+      "image": "images/mazaq-filter-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Costa Rica Tarrazu Honey, a specialty selection from Costa Rica (Medium). Key highlights: Honey, Peach, Caramel.",
+      "descriptionAr": "اكتشف MAZAAQ Costa Rica Tarrazu Honey من مَذاق (Medium). أبرز الإيحاءات والمواصفات: العسل، الخوخ، الكراميل."
+    },
+    {
+      "sku": "MAZAAQ-006",
+      "name": "MAZAAQ Panama Geisha Reserve",
+      "brand": "Panama",
+      "category": "filter-coffee",
+      "categoryIndex": 0,
+      "gender": "Light",
+      "family": "FILTER",
+      "subfamily": "LIGHT",
+      "notes": [
+        "Jasmine",
+        "Bergamot",
+        "Peach"
+      ],
+      "year": "2026",
+      "price": 24,
+      "image": "images/mazaq-filter-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Panama Geisha Reserve, a specialty selection from Panama (Light). Key highlights: Jasmine, Bergamot, Peach.",
+      "descriptionAr": "اكتشف MAZAAQ Panama Geisha Reserve من مَذاق (Light). أبرز الإيحاءات والمواصفات: الياسمين، البرغموت، الخوخ."
+    },
+    {
+      "sku": "MAZAAQ-007",
+      "name": "MAZAAQ Rwanda Bourbon Washed",
+      "brand": "Rwanda",
+      "category": "filter-coffee",
+      "categoryIndex": 0,
+      "gender": "Light-Medium",
+      "family": "FILTER",
+      "subfamily": "LIGHT-MEDIUM",
+      "notes": [
+        "Citrus",
+        "Honey",
+        "Jasmine"
+      ],
+      "year": "2026",
+      "price": 11,
+      "image": "images/mazaq-filter-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Rwanda Bourbon Washed, a specialty selection from Rwanda (Light-Medium). Key highlights: Citrus, Honey, Jasmine.",
+      "descriptionAr": "اكتشف MAZAAQ Rwanda Bourbon Washed من مَذاق (Light-Medium). أبرز الإيحاءات والمواصفات: الحمضيات، العسل، الياسمين."
+    },
+    {
+      "sku": "MAZAAQ-008",
+      "name": "MAZAAQ Burundi Kayanza",
+      "brand": "Burundi",
+      "category": "filter-coffee",
+      "categoryIndex": 0,
+      "gender": "Light",
+      "family": "FILTER",
+      "subfamily": "LIGHT",
+      "notes": [
+        "Strawberry",
+        "Citrus",
+        "Honey"
+      ],
+      "year": "2026",
+      "price": 11.5,
+      "image": "images/mazaq-filter-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Burundi Kayanza, a specialty selection from Burundi (Light). Key highlights: Strawberry, Citrus, Honey.",
+      "descriptionAr": "اكتشف MAZAAQ Burundi Kayanza من مَذاق (Light). أبرز الإيحاءات والمواصفات: الفراولة، الحمضيات، العسل."
+    },
+    {
+      "sku": "MAZAAQ-009",
+      "name": "MAZAAQ Guatemala Antigua",
+      "brand": "Guatemala",
+      "category": "filter-coffee",
+      "categoryIndex": 0,
+      "gender": "Medium",
+      "family": "FILTER",
+      "subfamily": "MEDIUM",
+      "notes": [
+        "Caramel",
+        "Citrus",
+        "Cocoa"
+      ],
+      "year": "2026",
+      "price": 10.5,
+      "image": "images/mazaq-filter-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Guatemala Antigua, a specialty selection from Guatemala (Medium). Key highlights: Caramel, Citrus, Cocoa.",
+      "descriptionAr": "اكتشف MAZAAQ Guatemala Antigua من مَذاق (Medium). أبرز الإيحاءات والمواصفات: الكراميل، الحمضيات، الكاكاو."
+    },
+    {
+      "sku": "MAZAAQ-010",
+      "name": "MAZAAQ Colombia El Paraiso",
+      "brand": "Colombia",
+      "category": "filter-coffee",
+      "categoryIndex": 0,
+      "gender": "Light",
+      "family": "FILTER",
+      "subfamily": "LIGHT",
+      "notes": [
+        "Strawberry",
+        "Peach",
+        "Vanilla"
+      ],
+      "year": "2026",
+      "price": 15,
+      "image": "images/mazaq-filter-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Colombia El Paraiso, a specialty selection from Colombia (Light). Key highlights: Strawberry, Peach, Vanilla.",
+      "descriptionAr": "اكتشف MAZAAQ Colombia El Paraiso من مَذاق (Light). أبرز الإيحاءات والمواصفات: الفراولة، الخوخ، الفانيليا."
+    },
+    {
+      "sku": "MAZAAQ-011",
+      "name": "MAZAAQ Ethiopia Sidama",
+      "brand": "Ethiopia",
+      "category": "filter-coffee",
+      "categoryIndex": 0,
+      "gender": "Light",
+      "family": "FILTER",
+      "subfamily": "LIGHT",
+      "notes": [
+        "Blueberry",
+        "Bergamot",
+        "Honey"
+      ],
+      "year": "2026",
+      "price": 11,
+      "image": "images/mazaq-filter-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Ethiopia Sidama, a specialty selection from Ethiopia (Light). Key highlights: Blueberry, Bergamot, Honey.",
+      "descriptionAr": "اكتشف MAZAAQ Ethiopia Sidama من مَذاق (Light). أبرز الإيحاءات والمواصفات: التوت الأزرق، البرغموت، العسل."
+    },
+    {
+      "sku": "MAZAAQ-012",
+      "name": "MAZAAQ El Salvador Pacamara",
+      "brand": "El Salvador",
+      "category": "filter-coffee",
+      "categoryIndex": 0,
+      "gender": "Light-Medium",
+      "family": "FILTER",
+      "subfamily": "LIGHT-MEDIUM",
+      "notes": [
+        "Peach",
+        "Caramel",
+        "Honey"
+      ],
+      "year": "2026",
+      "price": 12.5,
+      "image": "images/mazaq-filter-1.jpg",
+      "descriptionEn": "Discover MAZAAQ El Salvador Pacamara, a specialty selection from El Salvador (Light-Medium). Key highlights: Peach, Caramel, Honey.",
+      "descriptionAr": "اكتشف MAZAAQ El Salvador Pacamara من مَذاق (Light-Medium). أبرز الإيحاءات والمواصفات: الخوخ، الكراميل، العسل."
+    },
+    {
+      "sku": "MAZAAQ-013",
+      "name": "MAZAAQ Peru Chanchamayo",
+      "brand": "Peru",
+      "category": "filter-coffee",
+      "categoryIndex": 0,
+      "gender": "Medium",
+      "family": "FILTER",
+      "subfamily": "MEDIUM",
+      "notes": [
+        "Citrus",
+        "Caramel",
+        "Almond"
+      ],
+      "year": "2026",
+      "price": 10,
+      "image": "images/mazaq-filter-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Peru Chanchamayo, a specialty selection from Peru (Medium). Key highlights: Citrus, Caramel, Almond.",
+      "descriptionAr": "اكتشف MAZAAQ Peru Chanchamayo من مَذاق (Medium). أبرز الإيحاءات والمواصفات: الحمضيات، الكراميل، اللوز."
+    },
+    {
+      "sku": "MAZAAQ-014",
+      "name": "MAZAAQ Honduras Marcala",
+      "brand": "Honduras",
+      "category": "filter-coffee",
+      "categoryIndex": 0,
+      "gender": "Medium",
+      "family": "FILTER",
+      "subfamily": "MEDIUM",
+      "notes": [
+        "Honey",
+        "Caramel",
+        "Peach"
+      ],
+      "year": "2026",
+      "price": 10.5,
+      "image": "images/mazaq-filter-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Honduras Marcala, a specialty selection from Honduras (Medium). Key highlights: Honey, Caramel, Peach.",
+      "descriptionAr": "اكتشف MAZAAQ Honduras Marcala من مَذاق (Medium). أبرز الإيحاءات والمواصفات: العسل، الكراميل، الخوخ."
+    },
+    {
+      "sku": "MAZAAQ-015",
+      "name": "MAZAAQ Yemen Haraz Filter",
+      "brand": "Yemen",
+      "category": "filter-coffee",
+      "categoryIndex": 0,
+      "gender": "Light-Medium",
+      "family": "FILTER",
+      "subfamily": "LIGHT-MEDIUM",
+      "notes": [
+        "Blueberry",
+        "Dates",
+        "Caramel"
+      ],
+      "year": "2026",
+      "price": 18,
+      "image": "images/mazaq-filter-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Yemen Haraz Filter, a specialty selection from Yemen (Light-Medium). Key highlights: Blueberry, Dates, Caramel.",
+      "descriptionAr": "اكتشف MAZAAQ Yemen Haraz Filter من مَذاق (Light-Medium). أبرز الإيحاءات والمواصفات: التوت الأزرق، التمر، الكراميل."
+    },
+    {
+      "sku": "MAZAAQ-016",
+      "name": "MAZAAQ Brazil Santos Classic",
+      "brand": "Brazil",
+      "category": "espresso-beans",
+      "categoryIndex": 1,
+      "gender": "Medium-Dark",
+      "family": "ESPRESSO",
+      "subfamily": "MEDIUM-DARK",
+      "notes": [
+        "Dark Chocolate",
+        "Hazelnut",
+        "Caramel"
+      ],
+      "year": "2026",
+      "price": 9.5,
+      "image": "images/mazaq-espresso-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Brazil Santos Classic, a specialty selection from Brazil (Medium-Dark). Key highlights: Dark Chocolate, Hazelnut, Caramel.",
+      "descriptionAr": "اكتشف MAZAAQ Brazil Santos Classic من مَذاق (Medium-Dark). أبرز الإيحاءات والمواصفات: الشوكولاتة الداكنة، البندق، الكراميل."
+    },
+    {
+      "sku": "MAZAAQ-017",
+      "name": "MAZAAQ Colombia Supremo Espresso",
+      "brand": "Colombia",
+      "category": "espresso-beans",
+      "categoryIndex": 1,
+      "gender": "Medium-Dark",
+      "family": "ESPRESSO",
+      "subfamily": "MEDIUM-DARK",
+      "notes": [
+        "Cocoa",
+        "Caramel",
+        "Almond"
+      ],
+      "year": "2026",
+      "price": 10.5,
+      "image": "images/mazaq-espresso-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Colombia Supremo Espresso, a specialty selection from Colombia (Medium-Dark). Key highlights: Cocoa, Caramel, Almond.",
+      "descriptionAr": "اكتشف MAZAAQ Colombia Supremo Espresso من مَذاق (Medium-Dark). أبرز الإيحاءات والمواصفات: الكاكاو، الكراميل، اللوز."
+    },
+    {
+      "sku": "MAZAAQ-018",
+      "name": "MAZAAQ Italy Milano Blend",
+      "brand": "Blend",
+      "category": "espresso-beans",
+      "categoryIndex": 1,
+      "gender": "Dark",
+      "family": "ESPRESSO",
+      "subfamily": "DARK",
+      "notes": [
+        "Dark Chocolate",
+        "Toffee",
+        "Molasses"
+      ],
+      "year": "2026",
+      "price": 10,
+      "image": "images/mazaq-espresso-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Italy Milano Blend, a specialty selection from Blend (Dark). Key highlights: Dark Chocolate, Toffee, Molasses.",
+      "descriptionAr": "اكتشف MAZAAQ Italy Milano Blend من مَذاق (Dark). أبرز الإيحاءات والمواصفات: الشوكولاتة الداكنة، التوفي، الدبس."
+    },
+    {
+      "sku": "MAZAAQ-019",
+      "name": "MAZAAQ Brazil Cerrado",
+      "brand": "Brazil",
+      "category": "espresso-beans",
+      "categoryIndex": 1,
+      "gender": "Medium",
+      "family": "ESPRESSO",
+      "subfamily": "MEDIUM",
+      "notes": [
+        "Hazelnut",
+        "Brown Sugar",
+        "Cocoa"
+      ],
+      "year": "2026",
+      "price": 9.5,
+      "image": "images/mazaq-espresso-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Brazil Cerrado, a specialty selection from Brazil (Medium). Key highlights: Hazelnut, Brown Sugar, Cocoa.",
+      "descriptionAr": "اكتشف MAZAAQ Brazil Cerrado من مَذاق (Medium). أبرز الإيحاءات والمواصفات: البندق، السكر البني، الكاكاو."
+    },
+    {
+      "sku": "MAZAAQ-020",
+      "name": "MAZAAQ Sumatra Mandheling",
+      "brand": "Indonesia",
+      "category": "espresso-beans",
+      "categoryIndex": 1,
+      "gender": "Dark",
+      "family": "ESPRESSO",
+      "subfamily": "DARK",
+      "notes": [
+        "Dark Chocolate",
+        "Molasses",
+        "Vanilla"
+      ],
+      "year": "2026",
+      "price": 11.5,
+      "image": "images/mazaq-espresso-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Sumatra Mandheling, a specialty selection from Indonesia (Dark). Key highlights: Dark Chocolate, Molasses, Vanilla.",
+      "descriptionAr": "اكتشف MAZAAQ Sumatra Mandheling من مَذاق (Dark). أبرز الإيحاءات والمواصفات: الشوكولاتة الداكنة، الدبس، الفانيليا."
+    },
+    {
+      "sku": "MAZAAQ-021",
+      "name": "MAZAAQ Guatemala Huehuetenango",
+      "brand": "Guatemala",
+      "category": "espresso-beans",
+      "categoryIndex": 1,
+      "gender": "Medium-Dark",
+      "family": "ESPRESSO",
+      "subfamily": "MEDIUM-DARK",
+      "notes": [
+        "Cocoa",
+        "Toffee",
+        "Almond"
+      ],
+      "year": "2026",
+      "price": 11,
+      "image": "images/mazaq-espresso-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Guatemala Huehuetenango, a specialty selection from Guatemala (Medium-Dark). Key highlights: Cocoa, Toffee, Almond.",
+      "descriptionAr": "اكتشف MAZAAQ Guatemala Huehuetenango من مَذاق (Medium-Dark). أبرز الإيحاءات والمواصفات: الكاكاو، التوفي، اللوز."
+    },
+    {
+      "sku": "MAZAAQ-022",
+      "name": "MAZAAQ Nicaragua Jinotega",
+      "brand": "Nicaragua",
+      "category": "espresso-beans",
+      "categoryIndex": 1,
+      "gender": "Medium",
+      "family": "ESPRESSO",
+      "subfamily": "MEDIUM",
+      "notes": [
+        "Caramel",
+        "Hazelnut",
+        "Vanilla"
+      ],
+      "year": "2026",
+      "price": 10,
+      "image": "images/mazaq-espresso-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Nicaragua Jinotega, a specialty selection from Nicaragua (Medium). Key highlights: Caramel, Hazelnut, Vanilla.",
+      "descriptionAr": "اكتشف MAZAAQ Nicaragua Jinotega من مَذاق (Medium). أبرز الإيحاءات والمواصفات: الكراميل، البندق، الفانيليا."
+    },
+    {
+      "sku": "MAZAAQ-023",
+      "name": "MAZAAQ India Monsooned Malabar",
+      "brand": "India",
+      "category": "espresso-beans",
+      "categoryIndex": 1,
+      "gender": "Dark",
+      "family": "ESPRESSO",
+      "subfamily": "DARK",
+      "notes": [
+        "Dark Chocolate",
+        "Molasses",
+        "Clove"
+      ],
+      "year": "2026",
+      "price": 11,
+      "image": "images/mazaq-espresso-1.jpg",
+      "descriptionEn": "Discover MAZAAQ India Monsooned Malabar, a specialty selection from India (Dark). Key highlights: Dark Chocolate, Molasses, Clove.",
+      "descriptionAr": "اكتشف MAZAAQ India Monsooned Malabar من مَذاق (Dark). أبرز الإيحاءات والمواصفات: الشوكولاتة الداكنة، الدبس، القرنفل."
+    },
+    {
+      "sku": "MAZAAQ-024",
+      "name": "MAZAAQ House Crema Blend",
+      "brand": "Blend",
+      "category": "espresso-beans",
+      "categoryIndex": 1,
+      "gender": "Medium-Dark",
+      "family": "ESPRESSO",
+      "subfamily": "MEDIUM-DARK",
+      "notes": [
+        "Toffee",
+        "Hazelnut",
+        "Cocoa"
+      ],
+      "year": "2026",
+      "price": 9,
+      "image": "images/mazaq-espresso-1.jpg",
+      "descriptionEn": "Discover MAZAAQ House Crema Blend, a specialty selection from Blend (Medium-Dark). Key highlights: Toffee, Hazelnut, Cocoa.",
+      "descriptionAr": "اكتشف MAZAAQ House Crema Blend من مَذاق (Medium-Dark). أبرز الإيحاءات والمواصفات: التوفي، البندق، الكاكاو."
+    },
+    {
+      "sku": "MAZAAQ-025",
+      "name": "MAZAAQ Midnight Roast",
+      "brand": "Blend",
+      "category": "espresso-beans",
+      "categoryIndex": 1,
+      "gender": "Dark",
+      "family": "ESPRESSO",
+      "subfamily": "DARK",
+      "notes": [
+        "Dark Chocolate",
+        "Brown Sugar",
+        "Molasses"
+      ],
+      "year": "2026",
+      "price": 10.5,
+      "image": "images/mazaq-espresso-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Midnight Roast, a specialty selection from Blend (Dark). Key highlights: Dark Chocolate, Brown Sugar, Molasses.",
+      "descriptionAr": "اكتشف MAZAAQ Midnight Roast من مَذاق (Dark). أبرز الإيحاءات والمواصفات: الشوكولاتة الداكنة، السكر البني، الدبس."
+    },
+    {
+      "sku": "MAZAAQ-026",
+      "name": "MAZAAQ Velvet Espresso",
+      "brand": "Blend",
+      "category": "espresso-beans",
+      "categoryIndex": 1,
+      "gender": "Medium",
+      "family": "ESPRESSO",
+      "subfamily": "MEDIUM",
+      "notes": [
+        "Vanilla",
+        "Caramel",
+        "Almond"
+      ],
+      "year": "2026",
+      "price": 11,
+      "image": "images/mazaq-espresso-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Velvet Espresso, a specialty selection from Blend (Medium). Key highlights: Vanilla, Caramel, Almond.",
+      "descriptionAr": "اكتشف MAZAAQ Velvet Espresso من مَذاق (Medium). أبرز الإيحاءات والمواصفات: الفانيليا، الكراميل، اللوز."
+    },
+    {
+      "sku": "MAZAAQ-027",
+      "name": "MAZAAQ Uganda Bugisu",
+      "brand": "Uganda",
+      "category": "espresso-beans",
+      "categoryIndex": 1,
+      "gender": "Medium-Dark",
+      "family": "ESPRESSO",
+      "subfamily": "MEDIUM-DARK",
+      "notes": [
+        "Cocoa",
+        "Brown Sugar",
+        "Hazelnut"
+      ],
+      "year": "2026",
+      "price": 10,
+      "image": "images/mazaq-espresso-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Uganda Bugisu, a specialty selection from Uganda (Medium-Dark). Key highlights: Cocoa, Brown Sugar, Hazelnut.",
+      "descriptionAr": "اكتشف MAZAAQ Uganda Bugisu من مَذاق (Medium-Dark). أبرز الإيحاءات والمواصفات: الكاكاو، السكر البني، البندق."
+    },
+    {
+      "sku": "MAZAAQ-028",
+      "name": "MAZAAQ Mexico Chiapas",
+      "brand": "Mexico",
+      "category": "espresso-beans",
+      "categoryIndex": 1,
+      "gender": "Medium",
+      "family": "ESPRESSO",
+      "subfamily": "MEDIUM",
+      "notes": [
+        "Almond",
+        "Caramel",
+        "Cocoa"
+      ],
+      "year": "2026",
+      "price": 10.5,
+      "image": "images/mazaq-espresso-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Mexico Chiapas, a specialty selection from Mexico (Medium). Key highlights: Almond, Caramel, Cocoa.",
+      "descriptionAr": "اكتشف MAZAAQ Mexico Chiapas من مَذاق (Medium). أبرز الإيحاءات والمواصفات: اللوز، الكراميل، الكاكاو."
+    },
+    {
+      "sku": "MAZAAQ-029",
+      "name": "MAZAAQ Decaf Colombia Sugar Cane",
+      "brand": "Colombia",
+      "category": "espresso-beans",
+      "categoryIndex": 1,
+      "gender": "Medium",
+      "family": "ESPRESSO",
+      "subfamily": "MEDIUM",
+      "notes": [
+        "Caramel",
+        "Cocoa",
+        "Brown Sugar"
+      ],
+      "year": "2026",
+      "price": 12,
+      "image": "images/mazaq-espresso-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Decaf Colombia Sugar Cane, a specialty selection from Colombia (Medium). Key highlights: Caramel, Cocoa, Brown Sugar.",
+      "descriptionAr": "اكتشف MAZAAQ Decaf Colombia Sugar Cane من مَذاق (Medium). أبرز الإيحاءات والمواصفات: الكراميل، الكاكاو، السكر البني."
+    },
+    {
+      "sku": "MAZAAQ-030",
+      "name": "MAZAAQ Single Origin Ristretto",
+      "brand": "Brazil",
+      "category": "espresso-beans",
+      "categoryIndex": 1,
+      "gender": "Dark",
+      "family": "ESPRESSO",
+      "subfamily": "DARK",
+      "notes": [
+        "Dark Chocolate",
+        "Toffee",
+        "Hazelnut"
+      ],
+      "year": "2026",
+      "price": 12.5,
+      "image": "images/mazaq-espresso-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Single Origin Ristretto, a specialty selection from Brazil (Dark). Key highlights: Dark Chocolate, Toffee, Hazelnut.",
+      "descriptionAr": "اكتشف MAZAAQ Single Origin Ristretto من مَذاق (Dark). أبرز الإيحاءات والمواصفات: الشوكولاتة الداكنة، التوفي، البندق."
+    },
+    {
+      "sku": "MAZAAQ-031",
+      "name": "MAZAAQ Royal Cardamom Qahwa",
+      "brand": "Jordan",
+      "category": "arabic-coffee",
+      "categoryIndex": 2,
+      "gender": "Light",
+      "family": "ARABIC",
+      "subfamily": "LIGHT",
+      "notes": [
+        "Cardamom",
+        "Saffron"
+      ],
+      "year": "2026",
+      "price": 8.5,
+      "image": "images/mazaq-arabic-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Royal Cardamom Qahwa, a specialty selection from Jordan (Light). Key highlights: Cardamom, Saffron.",
+      "descriptionAr": "اكتشف MAZAAQ Royal Cardamom Qahwa من مَذاق (Light). أبرز الإيحاءات والمواصفات: الهيل، الزعفران."
+    },
+    {
+      "sku": "MAZAAQ-032",
+      "name": "MAZAAQ Najdi Blonde Roast",
+      "brand": "Saudi Blend",
+      "category": "arabic-coffee",
+      "categoryIndex": 2,
+      "gender": "Light",
+      "family": "ARABIC",
+      "subfamily": "LIGHT",
+      "notes": [
+        "Cardamom",
+        "Clove"
+      ],
+      "year": "2026",
+      "price": 9,
+      "image": "images/mazaq-arabic-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Najdi Blonde Roast, a specialty selection from Saudi Blend (Light). Key highlights: Cardamom, Clove.",
+      "descriptionAr": "اكتشف MAZAAQ Najdi Blonde Roast من مَذاق (Light). أبرز الإيحاءات والمواصفات: الهيل، القرنفل."
+    },
+    {
+      "sku": "MAZAAQ-033",
+      "name": "MAZAAQ Saffron Reserve Qahwa",
+      "brand": "Jordan",
+      "category": "arabic-coffee",
+      "categoryIndex": 2,
+      "gender": "Light-Medium",
+      "family": "ARABIC",
+      "subfamily": "LIGHT-MEDIUM",
+      "notes": [
+        "Saffron",
+        "Cardamom",
+        "Rosewater"
+      ],
+      "year": "2026",
+      "price": 12,
+      "image": "images/mazaq-arabic-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Saffron Reserve Qahwa, a specialty selection from Jordan (Light-Medium). Key highlights: Saffron, Cardamom, Rosewater.",
+      "descriptionAr": "اكتشف MAZAAQ Saffron Reserve Qahwa من مَذاق (Light-Medium). أبرز الإيحاءات والمواصفات: الزعفران، الهيل، ماء الورد."
+    },
+    {
+      "sku": "MAZAAQ-034",
+      "name": "MAZAAQ Levantine Dark Arabic",
+      "brand": "Jordan",
+      "category": "arabic-coffee",
+      "categoryIndex": 2,
+      "gender": "Dark",
+      "family": "ARABIC",
+      "subfamily": "DARK",
+      "notes": [
+        "Cardamom",
+        "Cocoa"
+      ],
+      "year": "2026",
+      "price": 7.5,
+      "image": "images/mazaq-arabic-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Levantine Dark Arabic, a specialty selection from Jordan (Dark). Key highlights: Cardamom, Cocoa.",
+      "descriptionAr": "اكتشف MAZAAQ Levantine Dark Arabic من مَذاق (Dark). أبرز الإيحاءات والمواصفات: الهيل، الكاكاو."
+    },
+    {
+      "sku": "MAZAAQ-035",
+      "name": "MAZAAQ Spiced Majlis Blend",
+      "brand": "Blend",
+      "category": "arabic-coffee",
+      "categoryIndex": 2,
+      "gender": "Light",
+      "family": "ARABIC",
+      "subfamily": "LIGHT",
+      "notes": [
+        "Cardamom",
+        "Cinnamon",
+        "Clove"
+      ],
+      "year": "2026",
+      "price": 9.5,
+      "image": "images/mazaq-arabic-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Spiced Majlis Blend, a specialty selection from Blend (Light). Key highlights: Cardamom, Cinnamon, Clove.",
+      "descriptionAr": "اكتشف MAZAAQ Spiced Majlis Blend من مَذاق (Light). أبرز الإيحاءات والمواصفات: الهيل، القرفة، القرنفل."
+    },
+    {
+      "sku": "MAZAAQ-036",
+      "name": "MAZAAQ Ginger & Cardamom Qahwa",
+      "brand": "Blend",
+      "category": "arabic-coffee",
+      "categoryIndex": 2,
+      "gender": "Light",
+      "family": "ARABIC",
+      "subfamily": "LIGHT",
+      "notes": [
+        "Cardamom",
+        "Ginger"
+      ],
+      "year": "2026",
+      "price": 8.5,
+      "image": "images/mazaq-arabic-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Ginger & Cardamom Qahwa, a specialty selection from Blend (Light). Key highlights: Cardamom, Ginger.",
+      "descriptionAr": "اكتشف MAZAAQ Ginger & Cardamom Qahwa من مَذاق (Light). أبرز الإيحاءات والمواصفات: الهيل، الزنجبيل."
+    },
+    {
+      "sku": "MAZAAQ-037",
+      "name": "MAZAAQ Mastic Heritage Coffee",
+      "brand": "Jordan",
+      "category": "arabic-coffee",
+      "categoryIndex": 2,
+      "gender": "Medium",
+      "family": "ARABIC",
+      "subfamily": "MEDIUM",
+      "notes": [
+        "Mastic",
+        "Cardamom"
+      ],
+      "year": "2026",
+      "price": 10,
+      "image": "images/mazaq-arabic-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Mastic Heritage Coffee, a specialty selection from Jordan (Medium). Key highlights: Mastic, Cardamom.",
+      "descriptionAr": "اكتشف MAZAAQ Mastic Heritage Coffee من مَذاق (Medium). أبرز الإيحاءات والمواصفات: المستكة، الهيل."
+    },
+    {
+      "sku": "MAZAAQ-038",
+      "name": "MAZAAQ Yemeni Khawlani Qahwa",
+      "brand": "Yemen",
+      "category": "arabic-coffee",
+      "categoryIndex": 2,
+      "gender": "Light",
+      "family": "ARABIC",
+      "subfamily": "LIGHT",
+      "notes": [
+        "Cardamom",
+        "Dates",
+        "Saffron"
+      ],
+      "year": "2026",
+      "price": 15,
+      "image": "images/mazaq-arabic-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Yemeni Khawlani Qahwa, a specialty selection from Yemen (Light). Key highlights: Cardamom, Dates, Saffron.",
+      "descriptionAr": "اكتشف MAZAAQ Yemeni Khawlani Qahwa من مَذاق (Light). أبرز الإيحاءات والمواصفات: الهيل، التمر، الزعفران."
+    },
+    {
+      "sku": "MAZAAQ-039",
+      "name": "MAZAAQ Rosewater Festive Roast",
+      "brand": "Jordan",
+      "category": "arabic-coffee",
+      "categoryIndex": 2,
+      "gender": "Light",
+      "family": "ARABIC",
+      "subfamily": "LIGHT",
+      "notes": [
+        "Rosewater",
+        "Cardamom"
+      ],
+      "year": "2026",
+      "price": 9.5,
+      "image": "images/mazaq-arabic-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Rosewater Festive Roast, a specialty selection from Jordan (Light). Key highlights: Rosewater, Cardamom.",
+      "descriptionAr": "اكتشف MAZAAQ Rosewater Festive Roast من مَذاق (Light). أبرز الإيحاءات والمواصفات: ماء الورد، الهيل."
+    },
+    {
+      "sku": "MAZAAQ-040",
+      "name": "MAZAAQ Golden Dallah Blend",
+      "brand": "Blend",
+      "category": "arabic-coffee",
+      "categoryIndex": 2,
+      "gender": "Light",
+      "family": "ARABIC",
+      "subfamily": "LIGHT",
+      "notes": [
+        "Cardamom",
+        "Saffron",
+        "Clove"
+      ],
+      "year": "2026",
+      "price": 11,
+      "image": "images/mazaq-arabic-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Golden Dallah Blend, a specialty selection from Blend (Light). Key highlights: Cardamom, Saffron, Clove.",
+      "descriptionAr": "اكتشف MAZAAQ Golden Dallah Blend من مَذاق (Light). أبرز الإيحاءات والمواصفات: الهيل، الزعفران، القرنفل."
+    },
+    {
+      "sku": "MAZAAQ-041",
+      "name": "MAZAAQ Classic Plain Arabic",
+      "brand": "Brazil",
+      "category": "arabic-coffee",
+      "categoryIndex": 2,
+      "gender": "Medium",
+      "family": "ARABIC",
+      "subfamily": "MEDIUM",
+      "notes": [
+        "Almond",
+        "Caramel"
+      ],
+      "year": "2026",
+      "price": 7,
+      "image": "images/mazaq-arabic-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Classic Plain Arabic, a specialty selection from Brazil (Medium). Key highlights: Almond, Caramel.",
+      "descriptionAr": "اكتشف MAZAAQ Classic Plain Arabic من مَذاق (Medium). أبرز الإيحاءات والمواصفات: اللوز، الكراميل."
+    },
+    {
+      "sku": "MAZAAQ-042",
+      "name": "MAZAAQ Extra Cardamom Dark",
+      "brand": "Jordan",
+      "category": "arabic-coffee",
+      "categoryIndex": 2,
+      "gender": "Dark",
+      "family": "ARABIC",
+      "subfamily": "DARK",
+      "notes": [
+        "Cardamom",
+        "Clove"
+      ],
+      "year": "2026",
+      "price": 8,
+      "image": "images/mazaq-arabic-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Extra Cardamom Dark, a specialty selection from Jordan (Dark). Key highlights: Cardamom, Clove.",
+      "descriptionAr": "اكتشف MAZAAQ Extra Cardamom Dark من مَذاق (Dark). أبرز الإيحاءات والمواصفات: الهيل، القرنفل."
+    },
+    {
+      "sku": "MAZAAQ-043",
+      "name": "MAZAAQ Cinnamon Warm Qahwa",
+      "brand": "Blend",
+      "category": "arabic-coffee",
+      "categoryIndex": 2,
+      "gender": "Light-Medium",
+      "family": "ARABIC",
+      "subfamily": "LIGHT-MEDIUM",
+      "notes": [
+        "Cinnamon",
+        "Cardamom",
+        "Dates"
+      ],
+      "year": "2026",
+      "price": 9,
+      "image": "images/mazaq-arabic-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Cinnamon Warm Qahwa, a specialty selection from Blend (Light-Medium). Key highlights: Cinnamon, Cardamom, Dates.",
+      "descriptionAr": "اكتشف MAZAAQ Cinnamon Warm Qahwa من مَذاق (Light-Medium). أبرز الإيحاءات والمواصفات: القرفة، الهيل، التمر."
+    },
+    {
+      "sku": "MAZAAQ-044",
+      "name": "MAZAAQ Desert Dawn Blonde",
+      "brand": "Ethiopia",
+      "category": "arabic-coffee",
+      "categoryIndex": 2,
+      "gender": "Light",
+      "family": "ARABIC",
+      "subfamily": "LIGHT",
+      "notes": [
+        "Cardamom",
+        "Saffron",
+        "Honey"
+      ],
+      "year": "2026",
+      "price": 10.5,
+      "image": "images/mazaq-arabic-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Desert Dawn Blonde, a specialty selection from Ethiopia (Light). Key highlights: Cardamom, Saffron, Honey.",
+      "descriptionAr": "اكتشف MAZAAQ Desert Dawn Blonde من مَذاق (Light). أبرز الإيحاءات والمواصفات: الهيل، الزعفران، العسل."
+    },
+    {
+      "sku": "MAZAAQ-045",
+      "name": "MAZAAQ Heritage Gift Tin Qahwa",
+      "brand": "Jordan",
+      "category": "arabic-coffee",
+      "categoryIndex": 2,
+      "gender": "Light",
+      "family": "ARABIC",
+      "subfamily": "LIGHT",
+      "notes": [
+        "Cardamom",
+        "Saffron",
+        "Mastic"
+      ],
+      "year": "2026",
+      "price": 16,
+      "image": "images/mazaq-arabic-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Heritage Gift Tin Qahwa, a specialty selection from Jordan (Light). Key highlights: Cardamom, Saffron, Mastic.",
+      "descriptionAr": "اكتشف MAZAAQ Heritage Gift Tin Qahwa من مَذاق (Light). أبرز الإيحاءات والمواصفات: الهيل، الزعفران، المستكة."
+    },
+    {
+      "sku": "MAZAAQ-046",
+      "name": "Hario V60 Glass Dripper 02",
+      "brand": "Hario",
+      "category": "brewing-gear",
+      "categoryIndex": 3,
+      "gender": "Gear",
+      "family": "GEAR",
+      "subfamily": "GEAR",
+      "notes": [
+        "Borosilicate Glass",
+        "Precision Pour"
+      ],
+      "year": "2026",
+      "price": 18,
+      "image": "images/mazaq-gear-1.jpg",
+      "descriptionEn": "Discover Hario V60 Glass Dripper 02, a specialty selection from Hario (Gear). Key highlights: Borosilicate Glass, Precision Pour.",
+      "descriptionAr": "اكتشف Hario V60 Glass Dripper 02 من مَذاق (Gear). أبرز الإيحاءات والمواصفات: زجاج البورسليكات، صب دقيق."
+    },
+    {
+      "sku": "MAZAAQ-047",
+      "name": "Fellow Stagg Gooseneck Kettle",
+      "brand": "Fellow",
+      "category": "brewing-gear",
+      "categoryIndex": 3,
+      "gender": "Gear",
+      "family": "GEAR",
+      "subfamily": "GEAR",
+      "notes": [
+        "Stainless Steel",
+        "Precision Pour"
+      ],
+      "year": "2026",
+      "price": 65,
+      "image": "images/mazaq-gear-1.jpg",
+      "descriptionEn": "Discover Fellow Stagg Gooseneck Kettle, a specialty selection from Fellow (Gear). Key highlights: Stainless Steel, Precision Pour.",
+      "descriptionAr": "اكتشف Fellow Stagg Gooseneck Kettle من مَذاق (Gear). أبرز الإيحاءات والمواصفات: فولاذ مقاوم للصدأ، صب دقيق."
+    },
+    {
+      "sku": "MAZAAQ-048",
+      "name": "Timemore C3 Hand Grinder",
+      "brand": "Timemore",
+      "category": "brewing-gear",
+      "categoryIndex": 3,
+      "gender": "Gear",
+      "family": "GEAR",
+      "subfamily": "GEAR",
+      "notes": [
+        "Burr Grinder",
+        "Stainless Steel"
+      ],
+      "year": "2026",
+      "price": 45,
+      "image": "images/mazaq-gear-1.jpg",
+      "descriptionEn": "Discover Timemore C3 Hand Grinder, a specialty selection from Timemore (Gear). Key highlights: Burr Grinder, Stainless Steel.",
+      "descriptionAr": "اكتشف Timemore C3 Hand Grinder من مَذاق (Gear). أبرز الإيحاءات والمواصفات: طاحونة تروس، فولاذ مقاوم للصدأ."
+    },
+    {
+      "sku": "MAZAAQ-049",
+      "name": "Hario Ceramic Dripper White",
+      "brand": "Hario",
+      "category": "brewing-gear",
+      "categoryIndex": 3,
+      "gender": "Gear",
+      "family": "GEAR",
+      "subfamily": "GEAR",
+      "notes": [
+        "Ceramic",
+        "Precision Pour"
+      ],
+      "year": "2026",
+      "price": 16,
+      "image": "images/mazaq-gear-1.jpg",
+      "descriptionEn": "Discover Hario Ceramic Dripper White, a specialty selection from Hario (Gear). Key highlights: Ceramic, Precision Pour.",
+      "descriptionAr": "اكتشف Hario Ceramic Dripper White من مَذاق (Gear). أبرز الإيحاءات والمواصفات: سيراميك، صب دقيق."
+    },
+    {
+      "sku": "MAZAAQ-050",
+      "name": "MAZAAQ Digital Brew Scale",
+      "brand": "MAZAAQ",
+      "category": "brewing-gear",
+      "categoryIndex": 3,
+      "gender": "Gear",
+      "family": "GEAR",
+      "subfamily": "GEAR",
+      "notes": [
+        "Digital Scale",
+        "Precision Pour"
+      ],
+      "year": "2026",
+      "price": 28,
+      "image": "images/mazaq-gear-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Digital Brew Scale, a specialty selection from MAZAAQ (Gear). Key highlights: Digital Scale, Precision Pour.",
+      "descriptionAr": "اكتشف MAZAAQ Digital Brew Scale من مَذاق (Gear). أبرز الإيحاءات والمواصفات: ميزان رقمي، صب دقيق."
+    },
+    {
+      "sku": "MAZAAQ-051",
+      "name": "Chemex Classic 6-Cup Carafe",
+      "brand": "Chemex",
+      "category": "brewing-gear",
+      "categoryIndex": 3,
+      "gender": "Gear",
+      "family": "GEAR",
+      "subfamily": "GEAR",
+      "notes": [
+        "Borosilicate Glass",
+        "Precision Pour"
+      ],
+      "year": "2026",
+      "price": 34,
+      "image": "images/mazaq-gear-1.jpg",
+      "descriptionEn": "Discover Chemex Classic 6-Cup Carafe, a specialty selection from Chemex (Gear). Key highlights: Borosilicate Glass, Precision Pour.",
+      "descriptionAr": "اكتشف Chemex Classic 6-Cup Carafe من مَذاق (Gear). أبرز الإيحاءات والمواصفات: زجاج البورسليكات، صب دقيق."
+    },
+    {
+      "sku": "MAZAAQ-052",
+      "name": "Baratza Encore Electric Grinder",
+      "brand": "Baratza",
+      "category": "brewing-gear",
+      "categoryIndex": 3,
+      "gender": "Gear",
+      "family": "GEAR",
+      "subfamily": "GEAR",
+      "notes": [
+        "Burr Grinder",
+        "Stainless Steel"
+      ],
+      "year": "2026",
+      "price": 95,
+      "image": "images/mazaq-gear-1.jpg",
+      "descriptionEn": "Discover Baratza Encore Electric Grinder, a specialty selection from Baratza (Gear). Key highlights: Burr Grinder, Stainless Steel.",
+      "descriptionAr": "اكتشف Baratza Encore Electric Grinder من مَذاق (Gear). أبرز الإيحاءات والمواصفات: طاحونة تروس، فولاذ مقاوم للصدأ."
+    },
+    {
+      "sku": "MAZAAQ-053",
+      "name": "MAZAAQ Glass Server 600ml",
+      "brand": "MAZAAQ",
+      "category": "brewing-gear",
+      "categoryIndex": 3,
+      "gender": "Gear",
+      "family": "GEAR",
+      "subfamily": "GEAR",
+      "notes": [
+        "Borosilicate Glass"
+      ],
+      "year": "2026",
+      "price": 14,
+      "image": "images/mazaq-gear-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Glass Server 600ml, a specialty selection from MAZAAQ (Gear). Key highlights: Borosilicate Glass.",
+      "descriptionAr": "اكتشف MAZAAQ Glass Server 600ml من مَذاق (Gear). أبرز الإيحاءات والمواصفات: زجاج البورسليكات."
+    },
+    {
+      "sku": "MAZAAQ-054",
+      "name": "Hario V60 Paper Filters (100ct)",
+      "brand": "Hario",
+      "category": "brewing-gear",
+      "categoryIndex": 3,
+      "gender": "Gear",
+      "family": "GEAR",
+      "subfamily": "GEAR",
+      "notes": [
+        "Precision Pour"
+      ],
+      "year": "2026",
+      "price": 5.5,
+      "image": "images/mazaq-gear-1.jpg",
+      "descriptionEn": "Discover Hario V60 Paper Filters (100ct), a specialty selection from Hario (Gear). Key highlights: Precision Pour.",
+      "descriptionAr": "اكتشف Hario V60 Paper Filters (100ct) من مَذاق (Gear). أبرز الإيحاءات والمواصفات: صب دقيق."
+    },
+    {
+      "sku": "MAZAAQ-055",
+      "name": "MAZAAQ Espresso Tamper 58mm",
+      "brand": "MAZAAQ",
+      "category": "brewing-gear",
+      "categoryIndex": 3,
+      "gender": "Gear",
+      "family": "GEAR",
+      "subfamily": "GEAR",
+      "notes": [
+        "Stainless Steel",
+        "Precision Pour"
+      ],
+      "year": "2026",
+      "price": 22,
+      "image": "images/mazaq-gear-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Espresso Tamper 58mm, a specialty selection from MAZAAQ (Gear). Key highlights: Stainless Steel, Precision Pour.",
+      "descriptionAr": "اكتشف MAZAAQ Espresso Tamper 58mm من مَذاق (Gear). أبرز الإيحاءات والمواصفات: فولاذ مقاوم للصدأ، صب دقيق."
+    },
+    {
+      "sku": "MAZAAQ-056",
+      "name": "MAZAAQ Dosing Cup & RDT",
+      "brand": "MAZAAQ",
+      "category": "brewing-gear",
+      "categoryIndex": 3,
+      "gender": "Gear",
+      "family": "GEAR",
+      "subfamily": "GEAR",
+      "notes": [
+        "Stainless Steel"
+      ],
+      "year": "2026",
+      "price": 12,
+      "image": "images/mazaq-gear-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Dosing Cup & RDT, a specialty selection from MAZAAQ (Gear). Key highlights: Stainless Steel.",
+      "descriptionAr": "اكتشف MAZAAQ Dosing Cup & RDT من مَذاق (Gear). أبرز الإيحاءات والمواصفات: فولاذ مقاوم للصدأ."
+    },
+    {
+      "sku": "MAZAAQ-057",
+      "name": "MAZAAQ Ceramic Tasting Cups (Set)",
+      "brand": "MAZAAQ",
+      "category": "brewing-gear",
+      "categoryIndex": 3,
+      "gender": "Gear",
+      "family": "GEAR",
+      "subfamily": "GEAR",
+      "notes": [
+        "Ceramic"
+      ],
+      "year": "2026",
+      "price": 19,
+      "image": "images/mazaq-gear-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Ceramic Tasting Cups (Set), a specialty selection from MAZAAQ (Gear). Key highlights: Ceramic.",
+      "descriptionAr": "اكتشف MAZAAQ Ceramic Tasting Cups (Set) من مَذاق (Gear). أبرز الإيحاءات والمواصفات: سيراميك."
+    },
+    {
+      "sku": "MAZAAQ-058",
+      "name": "MAZAAQ Brass Arabic Dallah",
+      "brand": "MAZAAQ",
+      "category": "brewing-gear",
+      "categoryIndex": 3,
+      "gender": "Gear",
+      "family": "GEAR",
+      "subfamily": "GEAR",
+      "notes": [
+        "Stainless Steel",
+        "Precision Pour"
+      ],
+      "year": "2026",
+      "price": 38,
+      "image": "images/mazaq-gear-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Brass Arabic Dallah, a specialty selection from MAZAAQ (Gear). Key highlights: Stainless Steel, Precision Pour.",
+      "descriptionAr": "اكتشف MAZAAQ Brass Arabic Dallah من مَذاق (Gear). أبرز الإيحاءات والمواصفات: فولاذ مقاوم للصدأ، صب دقيق."
+    },
+    {
+      "sku": "MAZAAQ-059",
+      "name": "MAZAAQ Milk Frothing Pitcher",
+      "brand": "MAZAAQ",
+      "category": "brewing-gear",
+      "categoryIndex": 3,
+      "gender": "Gear",
+      "family": "GEAR",
+      "subfamily": "GEAR",
+      "notes": [
+        "Stainless Steel",
+        "Precision Pour"
+      ],
+      "year": "2026",
+      "price": 13,
+      "image": "images/mazaq-gear-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Milk Frothing Pitcher, a specialty selection from MAZAAQ (Gear). Key highlights: Stainless Steel, Precision Pour.",
+      "descriptionAr": "اكتشف MAZAAQ Milk Frothing Pitcher من مَذاق (Gear). أبرز الإيحاءات والمواصفات: فولاذ مقاوم للصدأ، صب دقيق."
+    },
+    {
+      "sku": "MAZAAQ-060",
+      "name": "MAZAAQ Complete V60 Starter Kit",
+      "brand": "MAZAAQ",
+      "category": "brewing-gear",
+      "categoryIndex": 3,
+      "gender": "Gear",
+      "family": "GEAR",
+      "subfamily": "GEAR",
+      "notes": [
+        "Borosilicate Glass",
+        "Digital Scale",
+        "Precision Pour"
+      ],
+      "year": "2026",
+      "price": 55,
+      "image": "images/mazaq-gear-1.jpg",
+      "descriptionEn": "Discover MAZAAQ Complete V60 Starter Kit, a specialty selection from MAZAAQ (Gear). Key highlights: Borosilicate Glass, Digital Scale, Precision Pour.",
+      "descriptionAr": "اكتشف MAZAAQ Complete V60 Starter Kit من مَذاق (Gear). أبرز الإيحاءات والمواصفات: زجاج البورسليكات، ميزان رقمي، صب دقيق."
+    }
+  ]
+}

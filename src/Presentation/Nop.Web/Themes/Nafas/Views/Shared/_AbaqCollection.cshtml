@@ -1,0 +1,62 @@
+@model IEnumerable<ProductOverviewModel>
+@inject Nop.Core.IWorkContext workContext
+@{
+    var ar = (await workContext.GetWorkingLanguageAsync()).Rtl;
+    var query = Context.Request.Query;
+    var roast = query["roast"].ToString();
+    var sort = query["sort"].ToString();
+    var ceiling = int.TryParse(query["max"], out var max) && max > 0 ? max : 0;
+    var groups = new[] { ("", ar?"الكل":"All"), ("light",ar?"تحميص خفيف":"Light roast"), ("medium",ar?"تحميص متوسط":"Medium roast"), ("dark",ar?"تحميص داكن":"Dark roast") };
+    if (!groups.Any(g => g.Item1 == roast)) roast = "";
+    string RoastLevel(string sku) => sku switch {
+        var s when s.StartsWith("MAZAAQ-00") || s.StartsWith("MAZAAQ-01") => "light",
+        var s when s.StartsWith("MAZAAQ-02") || s.StartsWith("MAZAAQ-03") => "medium",
+        var s when s.StartsWith("MAZAAQ-04") || s.StartsWith("MAZAAQ-05") => "dark",
+        _ => "medium"
+    };
+    var items = Model.Where(p => (roast == "" || RoastLevel(p.Sku ?? "") == roast)
+        && (ceiling == 0 || p.ProductPrice.PriceValue <= ceiling));
+    items = sort switch {
+        "low" => items.OrderBy(p => p.ProductPrice.PriceValue),
+        "high" => items.OrderByDescending(p => p.ProductPrice.PriceValue),
+        _ => items
+    };
+    var list = items.ToList();
+    const int size = 12;
+    var pages = Math.Max(1,(list.Count + size - 1)/size);
+    var current = int.TryParse(query["page"],out var n) ? Math.Clamp(n,1,pages) : 1;
+    string Link(string level,int number) => $"?roast={level}&sort={(sort is "low" or "high" ? sort : "")}&max={(ceiling>0?ceiling.ToString():"")}&page={number}";
+}
+<div class="page category-page abaq-collection">
+    <h1>@(ViewData["CollectionName"] ?? (ar?"كل القهوة":"All coffee"))</h1>
+    <div class="abaq-tools">
+        <nav aria-label="@(ar?"درجة التحميص":"Shop by roast")">
+            @foreach(var g in groups){
+                <a href="@Link(g.Item1,1)" aria-current="@(roast==g.Item1?"true":null)">@g.Item2</a>
+            }
+        </nav>
+        <form method="get" action="@Context.Request.Path">
+            <input type="hidden" name="roast" value="@roast"/>
+            <input name="max" type="number" min="1" placeholder="@(ar?"أقصى سعر (د.أ)":"Max JOD")" aria-label="@(ar?"أقصى سعر بالدينار":"Maximum price in JOD")" value="@(ceiling>0?ceiling.ToString():"")"/>
+            <select name="sort" aria-label="@(ar?"الترتيب":"Sort by")">
+                <option value="">@(ar?"ترتيب مقترح":"Featured")</option>
+                <option value="low" selected="@(sort=="low")">@(ar?"الأقل سعرًا":"Lowest price")</option>
+                <option value="high" selected="@(sort=="high")">@(ar?"الأعلى سعرًا":"Highest price")</option>
+            </select>
+            <button type="submit">@(ar?"تطبيق":"Apply")</button>
+        </form>
+    </div>
+    <p>@(list.Count==0 ? (ar?"ما لقينا منتجات بهالمواصفات":"No matches") : $"{(current-1)*size+1}–{Math.Min(current*size,list.Count)} {(ar?"من":"of")} {list.Count}")
+        @if(ceiling>0 || roast!="" || sort!=""){<a href="@Context.Request.Path">@(ar?"مسح الفلاتر":"Clear filters")</a>}
+    </p>
+    <div class="page-body"><div class="product-grid"><div class="item-grid">
+        @foreach(var product in list.Skip((current-1)*size).Take(size)){
+            <div class="item-box">@await Html.PartialAsync("_ProductBox",product)</div>
+        }
+    </div></div></div>
+    @if(pages>1){
+        <nav class="abaq-pages" aria-label="@(ar?"صفحات المنتجات":"Product pages")">
+            @for(int i=1;i<=pages;i++){<a href="@Link(roast,i)" aria-current="@(current==i?"page":null)">@i</a>}
+        </nav>
+    }
+</div>

@@ -1,0 +1,790 @@
+[
+  {
+    "name": "MAZAAQ Ethiopia Yirgacheffe",
+    "family": "filter-coffee",
+    "notes": [
+      "Blueberry",
+      "Jasmine",
+      "Bergamot"
+    ],
+    "notesAr": [
+      "التوت الأزرق",
+      "الياسمين",
+      "البرغموت"
+    ]
+  },
+  {
+    "name": "MAZAAQ Ethiopia Guji Natural",
+    "family": "filter-coffee",
+    "notes": [
+      "Strawberry",
+      "Peach",
+      "Honey"
+    ],
+    "notesAr": [
+      "الفراولة",
+      "الخوخ",
+      "العسل"
+    ]
+  },
+  {
+    "name": "MAZAAQ Colombia Huila Pink Bourbon",
+    "family": "filter-coffee",
+    "notes": [
+      "Citrus",
+      "Peach",
+      "Caramel"
+    ],
+    "notesAr": [
+      "الحمضيات",
+      "الخوخ",
+      "الكراميل"
+    ]
+  },
+  {
+    "name": "MAZAAQ Kenya AA Nyeri",
+    "family": "filter-coffee",
+    "notes": [
+      "Blueberry",
+      "Citrus",
+      "Honey"
+    ],
+    "notesAr": [
+      "التوت الأزرق",
+      "الحمضيات",
+      "العسل"
+    ]
+  },
+  {
+    "name": "MAZAAQ Costa Rica Tarrazu Honey",
+    "family": "filter-coffee",
+    "notes": [
+      "Honey",
+      "Peach",
+      "Caramel"
+    ],
+    "notesAr": [
+      "العسل",
+      "الخوخ",
+      "الكراميل"
+    ]
+  },
+  {
+    "name": "MAZAAQ Panama Geisha Reserve",
+    "family": "filter-coffee",
+    "notes": [
+      "Jasmine",
+      "Bergamot",
+      "Peach"
+    ],
+    "notesAr": [
+      "الياسمين",
+      "البرغموت",
+      "الخوخ"
+    ]
+  },
+  {
+    "name": "MAZAAQ Rwanda Bourbon Washed",
+    "family": "filter-coffee",
+    "notes": [
+      "Citrus",
+      "Honey",
+      "Jasmine"
+    ],
+    "notesAr": [
+      "الحمضيات",
+      "العسل",
+      "الياسمين"
+    ]
+  },
+  {
+    "name": "MAZAAQ Burundi Kayanza",
+    "family": "filter-coffee",
+    "notes": [
+      "Strawberry",
+      "Citrus",
+      "Honey"
+    ],
+    "notesAr": [
+      "الفراولة",
+      "الحمضيات",
+      "العسل"
+    ]
+  },
+  {
+    "name": "MAZAAQ Guatemala Antigua",
+    "family": "filter-coffee",
+    "notes": [
+      "Caramel",
+      "Citrus",
+      "Cocoa"
+    ],
+    "notesAr": [
+      "الكراميل",
+      "الحمضيات",
+      "الكاكاو"
+    ]
+  },
+  {
+    "name": "MAZAAQ Colombia El Paraiso",
+    "family": "filter-coffee",
+    "notes": [
+      "Strawberry",
+      "Peach",
+      "Vanilla"
+    ],
+    "notesAr": [
+      "الفراولة",
+      "الخوخ",
+      "الفانيليا"
+    ]
+  },
+  {
+    "name": "MAZAAQ Ethiopia Sidama",
+    "family": "filter-coffee",
+    "notes": [
+      "Blueberry",
+      "Bergamot",
+      "Honey"
+    ],
+    "notesAr": [
+      "التوت الأزرق",
+      "البرغموت",
+      "العسل"
+    ]
+  },
+  {
+    "name": "MAZAAQ El Salvador Pacamara",
+    "family": "filter-coffee",
+    "notes": [
+      "Peach",
+      "Caramel",
+      "Honey"
+    ],
+    "notesAr": [
+      "الخوخ",
+      "الكراميل",
+      "العسل"
+    ]
+  },
+  {
+    "name": "MAZAAQ Peru Chanchamayo",
+    "family": "filter-coffee",
+    "notes": [
+      "Citrus",
+      "Caramel",
+      "Almond"
+    ],
+    "notesAr": [
+      "الحمضيات",
+      "الكراميل",
+      "اللوز"
+    ]
+  },
+  {
+    "name": "MAZAAQ Honduras Marcala",
+    "family": "filter-coffee",
+    "notes": [
+      "Honey",
+      "Caramel",
+      "Peach"
+    ],
+    "notesAr": [
+      "العسل",
+      "الكراميل",
+      "الخوخ"
+    ]
+  },
+  {
+    "name": "MAZAAQ Yemen Haraz Filter",
+    "family": "filter-coffee",
+    "notes": [
+      "Blueberry",
+      "Dates",
+      "Caramel"
+    ],
+    "notesAr": [
+      "التوت الأزرق",
+      "التمر",
+      "الكراميل"
+    ]
+  },
+  {
+    "name": "MAZAAQ Brazil Santos Classic",
+    "family": "espresso-beans",
+    "notes": [
+      "Dark Chocolate",
+      "Hazelnut",
+      "Caramel"
+    ],
+    "notesAr": [
+      "الشوكولاتة الداكنة",
+      "البندق",
+      "الكراميل"
+    ]
+  },
+  {
+    "name": "MAZAAQ Colombia Supremo Espresso",
+    "family": "espresso-beans",
+    "notes": [
+      "Cocoa",
+      "Caramel",
+      "Almond"
+    ],
+    "notesAr": [
+      "الكاكاو",
+      "الكراميل",
+      "اللوز"
+    ]
+  },
+  {
+    "name": "MAZAAQ Italy Milano Blend",
+    "family": "espresso-beans",
+    "notes": [
+      "Dark Chocolate",
+      "Toffee",
+      "Molasses"
+    ],
+    "notesAr": [
+      "الشوكولاتة الداكنة",
+      "التوفي",
+      "الدبس"
+    ]
+  },
+  {
+    "name": "MAZAAQ Brazil Cerrado",
+    "family": "espresso-beans",
+    "notes": [
+      "Hazelnut",
+      "Brown Sugar",
+      "Cocoa"
+    ],
+    "notesAr": [
+      "البندق",
+      "السكر البني",
+      "الكاكاو"
+    ]
+  },
+  {
+    "name": "MAZAAQ Sumatra Mandheling",
+    "family": "espresso-beans",
+    "notes": [
+      "Dark Chocolate",
+      "Molasses",
+      "Vanilla"
+    ],
+    "notesAr": [
+      "الشوكولاتة الداكنة",
+      "الدبس",
+      "الفانيليا"
+    ]
+  },
+  {
+    "name": "MAZAAQ Guatemala Huehuetenango",
+    "family": "espresso-beans",
+    "notes": [
+      "Cocoa",
+      "Toffee",
+      "Almond"
+    ],
+    "notesAr": [
+      "الكاكاو",
+      "التوفي",
+      "اللوز"
+    ]
+  },
+  {
+    "name": "MAZAAQ Nicaragua Jinotega",
+    "family": "espresso-beans",
+    "notes": [
+      "Caramel",
+      "Hazelnut",
+      "Vanilla"
+    ],
+    "notesAr": [
+      "الكراميل",
+      "البندق",
+      "الفانيليا"
+    ]
+  },
+  {
+    "name": "MAZAAQ India Monsooned Malabar",
+    "family": "espresso-beans",
+    "notes": [
+      "Dark Chocolate",
+      "Molasses",
+      "Clove"
+    ],
+    "notesAr": [
+      "الشوكولاتة الداكنة",
+      "الدبس",
+      "القرنفل"
+    ]
+  },
+  {
+    "name": "MAZAAQ House Crema Blend",
+    "family": "espresso-beans",
+    "notes": [
+      "Toffee",
+      "Hazelnut",
+      "Cocoa"
+    ],
+    "notesAr": [
+      "التوفي",
+      "البندق",
+      "الكاكاو"
+    ]
+  },
+  {
+    "name": "MAZAAQ Midnight Roast",
+    "family": "espresso-beans",
+    "notes": [
+      "Dark Chocolate",
+      "Brown Sugar",
+      "Molasses"
+    ],
+    "notesAr": [
+      "الشوكولاتة الداكنة",
+      "السكر البني",
+      "الدبس"
+    ]
+  },
+  {
+    "name": "MAZAAQ Velvet Espresso",
+    "family": "espresso-beans",
+    "notes": [
+      "Vanilla",
+      "Caramel",
+      "Almond"
+    ],
+    "notesAr": [
+      "الفانيليا",
+      "الكراميل",
+      "اللوز"
+    ]
+  },
+  {
+    "name": "MAZAAQ Uganda Bugisu",
+    "family": "espresso-beans",
+    "notes": [
+      "Cocoa",
+      "Brown Sugar",
+      "Hazelnut"
+    ],
+    "notesAr": [
+      "الكاكاو",
+      "السكر البني",
+      "البندق"
+    ]
+  },
+  {
+    "name": "MAZAAQ Mexico Chiapas",
+    "family": "espresso-beans",
+    "notes": [
+      "Almond",
+      "Caramel",
+      "Cocoa"
+    ],
+    "notesAr": [
+      "اللوز",
+      "الكراميل",
+      "الكاكاو"
+    ]
+  },
+  {
+    "name": "MAZAAQ Decaf Colombia Sugar Cane",
+    "family": "espresso-beans",
+    "notes": [
+      "Caramel",
+      "Cocoa",
+      "Brown Sugar"
+    ],
+    "notesAr": [
+      "الكراميل",
+      "الكاكاو",
+      "السكر البني"
+    ]
+  },
+  {
+    "name": "MAZAAQ Single Origin Ristretto",
+    "family": "espresso-beans",
+    "notes": [
+      "Dark Chocolate",
+      "Toffee",
+      "Hazelnut"
+    ],
+    "notesAr": [
+      "الشوكولاتة الداكنة",
+      "التوفي",
+      "البندق"
+    ]
+  },
+  {
+    "name": "MAZAAQ Royal Cardamom Qahwa",
+    "family": "arabic-coffee",
+    "notes": [
+      "Cardamom",
+      "Saffron"
+    ],
+    "notesAr": [
+      "الهيل",
+      "الزعفران"
+    ]
+  },
+  {
+    "name": "MAZAAQ Najdi Blonde Roast",
+    "family": "arabic-coffee",
+    "notes": [
+      "Cardamom",
+      "Clove"
+    ],
+    "notesAr": [
+      "الهيل",
+      "القرنفل"
+    ]
+  },
+  {
+    "name": "MAZAAQ Saffron Reserve Qahwa",
+    "family": "arabic-coffee",
+    "notes": [
+      "Saffron",
+      "Cardamom",
+      "Rosewater"
+    ],
+    "notesAr": [
+      "الزعفران",
+      "الهيل",
+      "ماء الورد"
+    ]
+  },
+  {
+    "name": "MAZAAQ Levantine Dark Arabic",
+    "family": "arabic-coffee",
+    "notes": [
+      "Cardamom",
+      "Cocoa"
+    ],
+    "notesAr": [
+      "الهيل",
+      "الكاكاو"
+    ]
+  },
+  {
+    "name": "MAZAAQ Spiced Majlis Blend",
+    "family": "arabic-coffee",
+    "notes": [
+      "Cardamom",
+      "Cinnamon",
+      "Clove"
+    ],
+    "notesAr": [
+      "الهيل",
+      "القرفة",
+      "القرنفل"
+    ]
+  },
+  {
+    "name": "MAZAAQ Ginger & Cardamom Qahwa",
+    "family": "arabic-coffee",
+    "notes": [
+      "Cardamom",
+      "Ginger"
+    ],
+    "notesAr": [
+      "الهيل",
+      "الزنجبيل"
+    ]
+  },
+  {
+    "name": "MAZAAQ Mastic Heritage Coffee",
+    "family": "arabic-coffee",
+    "notes": [
+      "Mastic",
+      "Cardamom"
+    ],
+    "notesAr": [
+      "المستكة",
+      "الهيل"
+    ]
+  },
+  {
+    "name": "MAZAAQ Yemeni Khawlani Qahwa",
+    "family": "arabic-coffee",
+    "notes": [
+      "Cardamom",
+      "Dates",
+      "Saffron"
+    ],
+    "notesAr": [
+      "الهيل",
+      "التمر",
+      "الزعفران"
+    ]
+  },
+  {
+    "name": "MAZAAQ Rosewater Festive Roast",
+    "family": "arabic-coffee",
+    "notes": [
+      "Rosewater",
+      "Cardamom"
+    ],
+    "notesAr": [
+      "ماء الورد",
+      "الهيل"
+    ]
+  },
+  {
+    "name": "MAZAAQ Golden Dallah Blend",
+    "family": "arabic-coffee",
+    "notes": [
+      "Cardamom",
+      "Saffron",
+      "Clove"
+    ],
+    "notesAr": [
+      "الهيل",
+      "الزعفران",
+      "القرنفل"
+    ]
+  },
+  {
+    "name": "MAZAAQ Classic Plain Arabic",
+    "family": "arabic-coffee",
+    "notes": [
+      "Almond",
+      "Caramel"
+    ],
+    "notesAr": [
+      "اللوز",
+      "الكراميل"
+    ]
+  },
+  {
+    "name": "MAZAAQ Extra Cardamom Dark",
+    "family": "arabic-coffee",
+    "notes": [
+      "Cardamom",
+      "Clove"
+    ],
+    "notesAr": [
+      "الهيل",
+      "القرنفل"
+    ]
+  },
+  {
+    "name": "MAZAAQ Cinnamon Warm Qahwa",
+    "family": "arabic-coffee",
+    "notes": [
+      "Cinnamon",
+      "Cardamom",
+      "Dates"
+    ],
+    "notesAr": [
+      "القرفة",
+      "الهيل",
+      "التمر"
+    ]
+  },
+  {
+    "name": "MAZAAQ Desert Dawn Blonde",
+    "family": "arabic-coffee",
+    "notes": [
+      "Cardamom",
+      "Saffron",
+      "Honey"
+    ],
+    "notesAr": [
+      "الهيل",
+      "الزعفران",
+      "العسل"
+    ]
+  },
+  {
+    "name": "MAZAAQ Heritage Gift Tin Qahwa",
+    "family": "arabic-coffee",
+    "notes": [
+      "Cardamom",
+      "Saffron",
+      "Mastic"
+    ],
+    "notesAr": [
+      "الهيل",
+      "الزعفران",
+      "المستكة"
+    ]
+  },
+  {
+    "name": "Hario V60 Glass Dripper 02",
+    "family": "brewing-gear",
+    "notes": [
+      "Borosilicate Glass",
+      "Precision Pour"
+    ],
+    "notesAr": [
+      "زجاج البورسليكات",
+      "صب دقيق"
+    ]
+  },
+  {
+    "name": "Fellow Stagg Gooseneck Kettle",
+    "family": "brewing-gear",
+    "notes": [
+      "Stainless Steel",
+      "Precision Pour"
+    ],
+    "notesAr": [
+      "فولاذ مقاوم للصدأ",
+      "صب دقيق"
+    ]
+  },
+  {
+    "name": "Timemore C3 Hand Grinder",
+    "family": "brewing-gear",
+    "notes": [
+      "Burr Grinder",
+      "Stainless Steel"
+    ],
+    "notesAr": [
+      "طاحونة تروس",
+      "فولاذ مقاوم للصدأ"
+    ]
+  },
+  {
+    "name": "Hario Ceramic Dripper White",
+    "family": "brewing-gear",
+    "notes": [
+      "Ceramic",
+      "Precision Pour"
+    ],
+    "notesAr": [
+      "سيراميك",
+      "صب دقيق"
+    ]
+  },
+  {
+    "name": "MAZAAQ Digital Brew Scale",
+    "family": "brewing-gear",
+    "notes": [
+      "Digital Scale",
+      "Precision Pour"
+    ],
+    "notesAr": [
+      "ميزان رقمي",
+      "صب دقيق"
+    ]
+  },
+  {
+    "name": "Chemex Classic 6-Cup Carafe",
+    "family": "brewing-gear",
+    "notes": [
+      "Borosilicate Glass",
+      "Precision Pour"
+    ],
+    "notesAr": [
+      "زجاج البورسليكات",
+      "صب دقيق"
+    ]
+  },
+  {
+    "name": "Baratza Encore Electric Grinder",
+    "family": "brewing-gear",
+    "notes": [
+      "Burr Grinder",
+      "Stainless Steel"
+    ],
+    "notesAr": [
+      "طاحونة تروس",
+      "فولاذ مقاوم للصدأ"
+    ]
+  },
+  {
+    "name": "MAZAAQ Glass Server 600ml",
+    "family": "brewing-gear",
+    "notes": [
+      "Borosilicate Glass"
+    ],
+    "notesAr": [
+      "زجاج البورسليكات"
+    ]
+  },
+  {
+    "name": "Hario V60 Paper Filters (100ct)",
+    "family": "brewing-gear",
+    "notes": [
+      "Precision Pour"
+    ],
+    "notesAr": [
+      "صب دقيق"
+    ]
+  },
+  {
+    "name": "MAZAAQ Espresso Tamper 58mm",
+    "family": "brewing-gear",
+    "notes": [
+      "Stainless Steel",
+      "Precision Pour"
+    ],
+    "notesAr": [
+      "فولاذ مقاوم للصدأ",
+      "صب دقيق"
+    ]
+  },
+  {
+    "name": "MAZAAQ Dosing Cup & RDT",
+    "family": "brewing-gear",
+    "notes": [
+      "Stainless Steel"
+    ],
+    "notesAr": [
+      "فولاذ مقاوم للصدأ"
+    ]
+  },
+  {
+    "name": "MAZAAQ Ceramic Tasting Cups (Set)",
+    "family": "brewing-gear",
+    "notes": [
+      "Ceramic"
+    ],
+    "notesAr": [
+      "سيراميك"
+    ]
+  },
+  {
+    "name": "MAZAAQ Brass Arabic Dallah",
+    "family": "brewing-gear",
+    "notes": [
+      "Stainless Steel",
+      "Precision Pour"
+    ],
+    "notesAr": [
+      "فولاذ مقاوم للصدأ",
+      "صب دقيق"
+    ]
+  },
+  {
+    "name": "MAZAAQ Milk Frothing Pitcher",
+    "family": "brewing-gear",
+    "notes": [
+      "Stainless Steel",
+      "Precision Pour"
+    ],
+    "notesAr": [
+      "فولاذ مقاوم للصدأ",
+      "صب دقيق"
+    ]
+  },
+  {
+    "name": "MAZAAQ Complete V60 Starter Kit",
+    "family": "brewing-gear",
+    "notes": [
+      "Borosilicate Glass",
+      "Digital Scale",
+      "Precision Pour"
+    ],
+    "notesAr": [
+      "زجاج البورسليكات",
+      "ميزان رقمي",
+      "صب دقيق"
+    ]
+  }
+]

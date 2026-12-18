@@ -1,0 +1,13 @@
+{
+  "Group": "Payment methods",
+  "FriendlyName": "PayPal Sandbox",
+  "SystemName": "Payments.NafasSandbox",
+  "Version": "5.00.1",
+  "SupportedVersions": [
+    "5.00"
+  ],
+  "Author": "NAFAS",
+  "DisplayOrder": 2,
+  "FileName": "Nop.Plugin.Payments.NafasSandbox.dll",
+  "Description": "Sandbox only. Simulated conversion from JOD to USD."
+}

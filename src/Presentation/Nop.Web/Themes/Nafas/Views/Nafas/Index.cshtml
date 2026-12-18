@@ -1,0 +1,9 @@
+@using Nop.Core
+@inject IWorkContext workContext
+@{
+    Layout = "_ColumnsOne";
+    var ar = (await workContext.GetWorkingLanguageAsync()).Rtl;
+    NopHtml.AddTitleParts(ar ? "مستشار مَذاق لاختيار القهوة" : "MAZAAQ AI coffee finder");
+    NopHtml.AppendPageCssClassParts("html-nafas-finder-page");
+}
+@{ await Html.RenderPartialAsync("_NafasFinder"); }

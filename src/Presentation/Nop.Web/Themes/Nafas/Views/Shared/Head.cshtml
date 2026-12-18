@@ -1,0 +1,13 @@
+@using Nop.Services.Themes
+@inject IThemeContext themeContext
+@{
+    Layout = "";
+    var rtl = await Html.ShouldUseRtlThemeAsync();
+    NopHtml.AppendCssFileParts("~/Themes/Nafas/Content/css/abaq.css");
+    NopHtml.AppendCssFileParts("~/Themes/Nafas/Content/css/nafas.css");
+    NopHtml.AppendCssFileParts($"~/Themes/Nafas/Content/css/styles{(rtl ? ".rtl" : "")}.css");
+    NopHtml.AppendCssFileParts("~/lib_npm/jquery-ui-dist/jquery-ui.min.css");
+}
+<meta name="theme-color" content="#300e22" />
+<link rel="icon" type="image/svg+xml" href="~/Themes/Nafas/Content/images/mark.svg" />
+@if (Context.Request.Path.Value?.TrimEnd('/') is "/login" or "/register") { <style>@@view-transition { navigation:auto; }</style> }

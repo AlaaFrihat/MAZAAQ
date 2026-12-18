@@ -1,0 +1,19 @@
+@model FooterModel
+@using Nop.Core
+@inject IWorkContext workContext
+@{ var ar = (await workContext.GetWorkingLanguageAsync()).Rtl; }
+<footer class="footer nafas-footer">
+    <div class="nafas-footer-main">
+        <div class="footer-brand">
+            <a class="nafas-wordmark" href="/" lang="en" dir="ltr">MAZAAQ.</a>
+            <p>@(ar ? "قهوةٌ تليق بمزاجك. وتفاصيل تُحمص بشغف." : "Coffee roasted for your ritual.")</p>
+            <span>@(ar ? "من الأردن، بشغفٍ للقهوة المختصة." : "From Jordan, with a love for specialty coffee.")</span>
+        </div>
+        <div><h2>@(ar ? "استكشف" : "Explore")</h2><a href="/coffee">@(ar?"كل القهوة":"All coffee")</a><a href="/filter-coffee">@(ar ? "قهوة الفلتر" : "Filter coffee")</a><a href="/espresso-beans">@(ar ? "محاصيل الإسبريسو" : "Espresso beans")</a><a href="/arabic-coffee">@(ar ? "القهوة العربية" : "Arabic coffee")</a><a href="/brewing-gear">@(ar ? "أدوات التحضير" : "Brewing gear")</a></div>
+        <div><h2>@(ar ? "مَذاق معك" : "Here to help")</h2><a href="/#how-it-works">@(ar?"كيف تختار قهوتك؟":"How it works")</a><a href="/coffee-finder">@(ar ? "مستشار اختيار القهوة" : "AI coffee finder")</a><a href="/about-us">@(ar ? "عن مَذاق" : "About MAZAAQ")</a><a href="/shippinginfo">@(ar ? "التوصيل والإرجاع" : "Delivery & returns")</a><a href="/customer/info">@T("Account.MyAccount")</a></div>
+        <div class="footer-note"><h2>@(ar ? "أهلًا بأول رشفة" : "Your first roast")</h2><p>@(ar ? "خصم ١٠٪ على طلبك بالكود" : "Enjoy 10% off your order with")</p><button type="button" class="coupon-code" data-copy-code="MAZAAQ10"><b dir="ltr">MAZAAQ10</b> @(ar?"نسخ":"Copy")</button><p>@(ar ? "الأسعار والطلبات تجريبية لمشروع المتجر." : "Demo prices and orders.")</p></div>
+    </div>
+    <div class="nafas-footer-bottom"><span>© @DateTime.Now.Year MAZAAQ | مَذاق</span><div><a href="/privacyinfo">@(ar ? "الخصوصية" : "Privacy")</a><a href="/conditionsofuse">@(ar ? "الشروط" : "Terms")</a></div><span class="footer-powered-by">Powered by <a href="https://www.nopcommerce.com/" target="_blank" rel="noopener">nopCommerce</a></span></div>
+</footer>
+
+

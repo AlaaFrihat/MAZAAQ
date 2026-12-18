@@ -1,0 +1,12 @@
+@model CategoryModel
+@inject Nop.Services.Catalog.IProductService products
+@inject Nop.Web.Factories.IProductModelFactory factory
+@inject Nop.Core.IStoreContext stores
+@{
+    Layout = "_ColumnsOne";
+    NopHtml.AddTitleParts(Model.Name);
+    var items = await products.SearchProductsAsync(storeId: (await stores.GetCurrentStoreAsync()).Id,
+        categoryIds: new List<int> { Model.Id }, visibleIndividuallyOnly: true);
+    ViewData["CollectionName"] = Model.Name;
+}
+@await Html.PartialAsync("_AbaqCollection", await factory.PrepareProductOverviewModelsAsync(items))

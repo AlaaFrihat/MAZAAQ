@@ -1,0 +1,31 @@
+@using Nop.Core
+@inject IWorkContext workContext
+@{ var ar = (await workContext.GetWorkingLanguageAsync()).Rtl;
+    string? Current(string path) => string.Equals(Context.Request.Path.Value?.TrimEnd('/'), path, StringComparison.OrdinalIgnoreCase) ? "page" : null;
+}
+<div class="nafas-announcement">
+    
+    <span>@(ar ? "توصيل مجاني داخل الأردن للطلبات من ١٠٠ دينار" : "Free Jordan delivery on orders from 100 JOD")</span>
+</div>
+<header class="header nafas-header abaq-bar">
+    <a class="skip" href="#main">@T("Header.SkipNavigation.Text")</a>
+    <div class="header-upper">
+        <div class="header-logo">@await Component.InvokeAsync(typeof(LogoViewComponent))</div>
+                <div role="search" class="search-box store-search-box">@await Component.InvokeAsync(typeof(SearchBoxViewComponent))</div>
+        <div class="nafas-header-right">
+            <div class="header-selectors-wrapper">@await Component.InvokeAsync(typeof(LanguageSelectorViewComponent))</div>
+            <div class="header-links-wrapper">@await Component.InvokeAsync(typeof(HeaderLinksViewComponent))</div>
+        </div>
+    </div>
+    <div class="nafas-nav-row">
+        <nav class="nafas-navigation" aria-label="@(ar ? "تصفح المتجر" : "Shop navigation")">
+            <a href="/coffee" aria-current="@Current("/coffee")">@(ar ? "كل القهوة" : "All coffee")</a>
+            <a href="/filter-coffee" aria-current="@Current("/filter-coffee")">@(ar ? "قهوة الفلتر" : "Filter")</a>
+            <a href="/espresso-beans" aria-current="@Current("/espresso-beans")">@(ar ? "الإسبريسو" : "Espresso")</a>
+            <a href="/arabic-coffee" aria-current="@Current("/arabic-coffee")">@(ar ? "القهوة العربية" : "Arabic coffee")</a>
+            <a href="/brewing-gear" aria-current="@Current("/brewing-gear")">@(ar ? "أدوات التحضير" : "Brewing gear")</a>
+            <a class="finder-nav" href="/coffee-finder" aria-current="@Current("/coffee-finder")"><span aria-hidden="true">✧</span> @if (ar) { <text>اكتشف قهوتك</text> } else { <span class="finder-full">Find your coffee</span><span class="finder-short">Coffee finder</span> }</a>
+        </nav>
+
+    </div>
+</header>

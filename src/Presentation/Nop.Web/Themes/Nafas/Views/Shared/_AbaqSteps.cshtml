@@ -1,0 +1,10 @@
+@model int
+@{
+    var ar = await Html.ShouldUseRtlThemeAsync();
+    var labels = ar ? new[] {"السلة","إتمام الشراء","تأكيد الطلب"} : new[] {"Bag","Checkout","Confirmation"};
+}
+<ol class="abaq-steps" aria-label="@(ar ? "خطوات الطلب" : "Order progress")">
+@for(var i=0;i<labels.Length;i++){
+    <li class="@(i<=Model ? "reached":"")" aria-current="@(i==Model ? "step":null)"><span>@(i+1)</span>@labels[i]</li>
+}
+</ol>
