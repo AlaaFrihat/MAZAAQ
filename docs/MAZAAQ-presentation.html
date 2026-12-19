@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MAZAAQ | مَذاق — nopCommerce &amp; Business Model</title>
+<style>
+  :root {
+    --espresso: #24160E;
+    --espresso-2: #382215;
+    --copper: #8B4D24;
+    --copper-light: #B87B3E;
+    --gold: #E5B77B;
+    --cream: #FAF6F1;
+    --cream-2: #F2EAE0;
+    --line: #E3D6C8;
+    --muted: #6E584B;
+    --ink: #24160E;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, 'Noto Sans Arabic', Arial, sans-serif;
+    background: var(--espresso);
+    color: var(--ink);
+    overflow: hidden;
+  }
+  .deck { position: relative; width: 100vw; height: 100vh; }
+  .slide {
+    position: absolute;
+    inset: 0;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    padding: 56px 7vw 88px;
+    background: var(--cream);
+    overflow-y: auto;
+  }
+  .slide.active { display: flex; }
+  .slide.dark {
+    background: radial-gradient(circle at 18% 20%, #4A2B18 0%, var(--espresso) 60%);
+    color: var(--cream);
+  }
+  .slide-tag {
+    display: inline-block;
+    width: fit-content;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    color: var(--copper);
+    background: var(--cream-2);
+    border: 1px solid var(--line);
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+  .slide.dark .slide-tag {
+    color: var(--gold);
+    background: rgba(229, 183, 123, .12);
+    border-color: rgba(229, 183, 123, .35);
+  }
+  h1 {
+    font-size: clamp(38px, 5vw, 68px);
+    line-height: 1.2;
+    font-weight: 800;
+    margin-bottom: 18px;
+  }
+  h1 span.gold { color: var(--gold); }
+  h2 {
+    font-size: clamp(26px, 3vw, 40px);
+    line-height: 1.3;
+    color: var(--espresso);
+    margin-bottom: 24px;
+    font-weight: 800;
+  }
+  p.lead {
+    font-size: clamp(16px, 1.5vw, 22px);
+    line-height: 1.85;
+    color: #E9DCCB;
+    max-width: 44em;
+  }
+  .brand-row { display: flex; align-items: center; gap: 18px; margin-bottom: 24px; }
+  .brand-en { font-family: Georgia, serif; font-size: 32px; letter-spacing: 5px; color: var(--cream); font-weight: 600; }
+  .brand-en b { color: var(--gold); }
+  .brand-sep { width: 1px; height: 28px; background: rgba(229,183,123,.4); }
+  .brand-ar { font-size: 24px; color: var(--gold); font-weight: 700; }
+
+  .meta-pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
+  .meta-pills span {
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(229,183,123,.28);
+    color: #F4E8D8;
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-size: 14px;
+  }
+
+  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .card {
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 6px 20px rgba(36,22,14,.05);
+  }
+  .card.accent {
+    background: linear-gradient(145deg, var(--espresso), var(--espresso-2));
+    color: var(--cream);
+    border-color: rgba(229,183,123,.3);
+  }
+  .card h3 { font-size: 18px; color: var(--copper); margin-bottom: 10px; font-weight: 700; }
+  .card.accent h3 { color: var(--gold); }
+  .card p, .card li { font-size: 15px; line-height: 1.75; color: #3B291E; }
+  .card.accent p, .card.accent li { color: #EFE4D6; }
+  .card ul { padding-inline-start: 18px; }
+  .card li { margin-bottom: 6px; }
+
+  .stat-num { font-size: clamp(28px, 3vw, 42px); font-weight: 800; color: var(--copper); line-height: 1.1; margin-bottom: 6px; }
+  .card.accent .stat-num { color: var(--gold); }
+
+  .bmc-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+  .bmc-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--copper);
+    border-radius: 12px;
+    padding: 14px;
+  }
+  .bmc-card.span-2 { grid-column: span 2; }
+  .bmc-card.highlight { background: var(--cream-2); border-top-color: var(--espresso); }
+  .bmc-card h3 { font-size: 14px; color: var(--espresso); margin-bottom: 8px; font-weight: 800; }
+  .bmc-card ul { padding-inline-start: 16px; }
+  .bmc-card li { font-size: 13px; line-height: 1.65; color: #3B291E; margin-bottom: 3px; }
+
+  .flow { display: flex; align-items: stretch; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+  .flow-step {
+    flex: 1;
+    min-width: 150px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 16px;
+    text-align: center;
+  }
+  .flow-step .num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: var(--copper);
+    color: #fff;
+    font-weight: 800;
+    margin-bottom: 10px;
+  }
+  .flow-step h4 { font-size: 16px; color: var(--espresso); margin-bottom: 6px; }
+  .flow-step p { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+  table.clean {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+    margin-top: 10px;
+  }
+  table.clean th, table.clean td { padding: 13px 16px; text-align: start; border-bottom: 1px solid var(--line); font-size: 15px; }
+  table.clean th { background: var(--espresso); color: var(--gold); font-weight: 700; }
+  table.clean tr:last-child td { border-bottom: 0; }
+
+  .lang-toggle {
+    position: fixed;
+    top: 18px;
+    inset-inline-end: 28px;
+    z-index: 55;
+    background: var(--espresso);
+    color: var(--gold);
+    border: 1px solid rgba(229,183,123,.45);
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .2s;
+  }
+  .lang-toggle:hover { background: var(--copper); color: #fff; }
+
+  .controls {
+    position: fixed;
+    bottom: 18px;
+    inset-inline: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 50;
+    pointer-events: none;
+  }
+  .controls > * { pointer-events: auto; }
+  .nav-btns { display: flex; gap: 10px; }
+  .nav-btns button, .print-btn {
+    background: var(--espresso);
+    color: var(--cream);
+    border: 1px solid rgba(229,183,123,.4);
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .2s;
+  }
+  .nav-btns button:hover, .print-btn:hover { background: var(--copper); }
+  .nav-btns button:disabled { opacity: .35; cursor: not-allowed; }
+  .counter {
+    background: rgba(36,22,14,.9);
+    color: var(--gold);
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    border: 1px solid rgba(229,183,123,.3);
+  }
+  .progress { position: fixed; top: 0; inset-inline: 0; height: 4px; background: rgba(139,77,36,.15); z-index: 60; }
+  .progress-bar { height: 100%; background: linear-gradient(90deg, var(--copper), var(--gold)); width: 14.28%; transition: width .25s ease; }
+
+  html[lang="ar"] .en-only { display: none !important; }
+  html[lang="en"] .ar-only { display: none !important; }
+
+  @media (max-width: 900px) {
+    .grid-2, .grid-3, .grid-4, .bmc-grid { grid-template-columns: 1fr; }
+    .bmc-card.span-2 { grid-column: span 1; }
+    .slide { padding: 54px 20px 92px; justify-content: flex-start; }
+  }
+  @media print {
+    html, body { overflow: visible; height: auto; background: #fff; }
+    .controls, .progress, .lang-toggle { display: none !important; }
+    .slide { position: relative; display: flex !important; page-break-after: always; height: 100vh; width: 100vw; overflow: hidden; }
+  }
+</style>
+</head>
+<body>
+<div class="progress"><div class="progress-bar" id="bar"></div></div>
+<button class="lang-toggle" id="langBtn" type="button">English</button>
+
+<main class="deck">
+  <!-- Slide 1 -->
+  <section class="slide dark active">
+    <div class="brand-row">
+      <div class="brand-en" dir="ltr">MAZAAQ<b>.</b></div>
+      <div class="brand-sep"></div>
+      <div class="brand-ar">مَذاق</div>
+    </div>
+    <span class="slide-tag">
+      <span class="ar-only">عرض تقديمي · nopCommerce &amp; Business Model</span>
+      <span class="en-only">Presentation · nopCommerce &amp; Business Model</span>
+    </span>
+    <h1>
+      <span class="ar-only">متجر قهوة مختصة ذكي<br/><span class="gold">مبني على nopCommerce</span></span>
+      <span class="en-only">Smart Specialty Coffee Store<br/><span class="gold">Built on nopCommerce</span></span>
+    </h1>
+    <p class="lead">
+      <span class="ar-only">تجربة تسوق إلكتروني ثنائية اللغة (عربي / إنجليزي) بهوية <strong>Espresso &amp; Copper</strong>، مدعومة بمستشار ذكاء اصطناعي محلي يساعد الزبون على اختيار القهوة الأنسب لذوقه وميزانيته.</span>
+      <span class="en-only">A bilingual (Arabic / English) e-commerce experience featuring an <strong>Espresso &amp; Copper</strong> luxury theme, powered by a local AI assistant that matches customers with their ideal coffee.</span>
+    </p>
+    <div class="meta-pills">
+      <span>nopCommerce 5.00.2</span>
+      <span>.NET 10 &amp; SQL Server</span>
+      <span><span class="ar-only">60 منتج · 4 أقسام</span><span class="en-only">60 Products · 4 Collections</span></span>
+      <span>Ollama · embeddinggemma:300m</span>
+      <span><span class="ar-only">العملة: JOD</span><span class="en-only">Currency: JOD</span></span>
+    </div>
+  </section>
+
+  <!-- Slide 2 -->
+  <section class="slide">
+    <span class="slide-tag"><span class="ar-only">01 · الفكرة</span><span class="en-only">01 · Concept</span></span>
+    <h2><span class="ar-only">المشكلة والحل الذي يقدّمه «مَذاق»</span><span class="en-only">The Problem &amp; MAZAAQ’s Solution</span></h2>
+    <div class="grid-2">
+      <div class="card">
+        <h3><span class="ar-only">المشكلة لدى المشتري</span><span class="en-only">Customer Pain Points</span></h3>
+        <ul>
+          <li><span class="ar-only">كثرة أنواع البن والمحاصيل ودرجات التحميص (فلتر، إسبريسو، عربي) تربك المشتري غير المختص.</span><span class="en-only">Too many origins, roast levels, and brew styles overwhelm everyday coffee buyers.</span></li>
+          <li><span class="ar-only">المتاجر التقليدية تعتمد على البحث بالاسم فقط وليس بالذوق أو الإيحاءات (شوكولاتة، توت، هيل).</span><span class="en-only">Traditional stores only search by product name—not by flavor notes (chocolate, berry, cardamom).</span></li>
+          <li><span class="ar-only">تفاوت الأسعار وصعوبة مقارنة المنتجات بسرعة قبل الشراء.</span><span class="en-only">Comparing options and matching them to a budget takes too much time.</span></li>
+        </ul>
+      </div>
+      <div class="card accent">
+        <h3><span class="ar-only">الحل في متجر MAZAAQ</span><span class="en-only">The MAZAAQ Solution</span></h3>
+        <ul>
+          <li><span class="ar-only">كتالوج منظم من <strong>4 أقسام واضحة</strong> و<strong>60 منتجًا</strong> مع أوصاف عربية وإنجليزية.</span><span class="en-only">A structured catalog of <strong>4 clear collections</strong> and <strong>60 products</strong> in Arabic and English.</span></li>
+          <li><span class="ar-only"><strong>مستشار قهوة ذكي محلي</strong> يفهم وصف الزبون وميزانيته ويرشح أقرب 3 منتجات فعلية.</span><span class="en-only">A <strong>local AI Coffee Finder</strong> that understands taste &amp; budget and recommends real catalog matches.</span></li>
+          <li><span class="ar-only">مقارنة مباشرة داخل الشات + سلة وكوبونات ودفع تجريبي وفاتورة PDF بهوية المتجر.</span><span class="en-only">In-chat comparison, cart, coupons, demo checkout, and branded PDF invoices.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Slide 3 -->
+  <section class="slide">
+    <span class="slide-tag"><span class="ar-only">02 · المنصة</span><span class="en-only">02 · Platform</span></span>
+    <h2><span class="ar-only">لماذا اخترنا nopCommerce؟</span><span class="en-only">Why nopCommerce?</span></h2>
+    <div class="grid-3">
+      <div class="card">
+        <h3><span class="ar-only">مفتوح المصدر وقوي</span><span class="en-only">Open-Source &amp; Scalable</span></h3>
+        <p><span class="ar-only">مبني على <strong>.NET 10</strong> و<strong>SQL Server</strong> بأداء عالٍ ومعمارية نظيفة قابلة للتوسع دون رسوم ترخيص شهرية.</span><span class="en-only">Built on <strong>.NET 10</strong> and <strong>SQL Server</strong> with enterprise architecture and zero monthly license fees.</span></p>
+      </div>
+      <div class="card">
+        <h3><span class="ar-only">ثنائي اللغة وعالمي</span><span class="en-only">Bilingual &amp; Multi-Currency</span></h3>
+        <p><span class="ar-only">دعم أصيل للعربية (<strong>RTL</strong>) والإنجليزية (<strong>LTR</strong>)، وتخصيص العملة الأساسية للدينار الأردني <strong>JOD</strong> بسهولة.</span><span class="en-only">Native <strong>RTL / LTR</strong> localization support with Jordanian Dinar (<strong>JOD</strong>) configured as the primary currency.</span></p>
+      </div>
+      <div class="card">
+        <h3><span class="ar-only">نظام إضافات وثيمات مرن</span><span class="en-only">Flexible Themes &amp; Plugins</span></h3>
+        <p><span class="ar-only">بنينا ثيم <strong>Espresso &amp; Copper</strong> المستقل وإضافات الشحن والدفع عند الاستلام و<strong>PayPal Sandbox</strong> دون المساس بنواة النظام.</span><span class="en-only">Custom <strong>Espresso &amp; Copper</strong> theme plus shipping, COD, and <strong>PayPal Sandbox</strong> plugins without touching the core.</span></p>
+      </div>
+      <div class="card">
+        <h3><span class="ar-only">لوحة إدارة متكاملة</span><span class="en-only">Full Admin Dashboard</span></h3>
+        <p><span class="ar-only">إدارة المنتجات والأقسام والمخزون والعملاء والطلبات والخصومات والتقارير جاهزة بالكامل من <code>/admin</code>.</span><span class="en-only">Complete management for products, categories, inventory, customers, orders, and coupons at <code>/admin</code>.</span></p>
+      </div>
+      <div class="card">
+        <h3><span class="ar-only">تجربة شراء كاملة</span><span class="en-only">Complete Checkout Flow</span></h3>
+        <p><span class="ar-only">السلة، المفضلة، كوبونات الخصم، حسابات العملاء، التوصيل، ومراجعة الطلب وإصدار فاتورة PDF رسمية.</span><span class="en-only">Cart, wishlist, discount coupons, customer accounts, Jordan delivery, and custom PDF order invoices.</span></p>
+      </div>
+      <div class="card">
+        <h3><span class="ar-only">جاهز للدمج مع الذكاء الاصطناعي</span><span class="en-only">AI-Ready Architecture</span></h3>
+        <p><span class="ar-only">سهولة إضافة Controllers مخصصة للربط مع <strong>Ollama</strong> محليًا لتقديم توصية دلالية حقيقية بدون API مدفوع.</span><span class="en-only">Clean custom ASP.NET Controllers integrate directly with local <strong>Ollama</strong>—no paid AI APIs needed.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Slide 4 -->
+  <section class="slide">
+    <span class="slide-tag"><span class="ar-only">03 · الكتالوج والتقنيات</span><span class="en-only">03 · Catalog &amp; Specs</span></span>
+    <h2><span class="ar-only">أرقام ومكونات متجر MAZAAQ</span><span class="en-only">MAZAAQ Catalog by the Numbers</span></h2>
+    <div class="grid-4" style="margin-bottom:20px">
+      <div class="card accent"><div class="stat-num">60</div><p><span class="ar-only">منتج قهوة وأدوات تحضير بصور وهوية موحدة</span><span class="en-only">Branded coffee &amp; brewing gear products</span></p></div>
+      <div class="card"><div class="stat-num">4</div><p><span class="ar-only">أقسام رئيسية (15 منتجًا في كل قسم)</span><span class="en-only">Main collections (15 products each)</span></p></div>
+      <div class="card"><div class="stat-num">2</div><p><span class="ar-only">لغتان كاملتان (عربي RTL وإنجليزي LTR)</span><span class="en-only">Full languages (Arabic RTL &amp; English LTR)</span></p></div>
+      <div class="card"><div class="stat-num">768</div><p><span class="ar-only">بُعد المتجهات الدلالية في نموذج AI المحلي</span><span class="en-only">Embedding dimensions in local AI model</span></p></div>
+    </div>
+    <table class="clean">
+      <thead>
+        <tr>
+          <th><span class="ar-only">القسم</span><span class="en-only">Collection</span></th>
+          <th><span class="ar-only">الرابط</span><span class="en-only">Route</span></th>
+          <th><span class="ar-only">عدد المنتجات</span><span class="en-only">Products</span></th>
+          <th><span class="ar-only">أبرز الخصائص</span><span class="en-only">Highlights</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong><span class="ar-only">قهوة الفلتر</span><span class="en-only">Filter Coffee</span></strong></td><td dir="ltr">/filter-coffee</td><td>15</td><td><span class="ar-only">إيحاءات فاكهية وزهرية (V60 / Chemex)</span><span class="en-only">Fruity &amp; floral notes (V60 / Chemex)</span></td></tr>
+        <tr><td><strong><span class="ar-only">محاصيل الإسبريسو</span><span class="en-only">Espresso Beans</span></strong></td><td dir="ltr">/espresso-beans</td><td>15</td><td><span class="ar-only">قوام غني، شوكولاتة داكنة، كراميل ومكسرات</span><span class="en-only">Rich body, dark cocoa, caramel &amp; nuts</span></td></tr>
+        <tr><td><strong><span class="ar-only">القهوة العربية</span><span class="en-only">Arabic Coffee</span></strong></td><td dir="ltr">/arabic-coffee</td><td>15</td><td><span class="ar-only">تحميص أشقر وداكن مع الهيل والزعفران</span><span class="en-only">Blonde &amp; dark roasts with cardamom &amp; saffron</span></td></tr>
+        <tr><td><strong><span class="ar-only">أدوات التحضير</span><span class="en-only">Brewing Gear</span></strong></td><td dir="ltr">/brewing-gear</td><td>15</td><td><span class="ar-only">أباريق، مطاحن، موازين وأطقم تقطير</span><span class="en-only">Kettles, grinders, scales &amp; pour-over kits</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Slide 5 -->
+  <section class="slide">
+    <span class="slide-tag"><span class="ar-only">04 · نموذج العمل</span><span class="en-only">04 · Business Model</span></span>
+    <h2><span class="ar-only">Business Model Canvas — مَذاق</span><span class="en-only">Business Model Canvas — MAZAAQ</span></h2>
+    <div class="bmc-grid">
+      <div class="bmc-card">
+        <h3><span class="ar-only">الشركاء الرئيسيون</span><span class="en-only">Key Partners</span></h3>
+        <ul>
+          <li><span class="ar-only">محامص وموردو البن المختص</span><span class="en-only">Specialty coffee roasters &amp; importers</span></li>
+          <li><span class="ar-only">شركات التوصيل المحلي داخل الأردن</span><span class="en-only">Local delivery couriers in Jordan</span></li>
+          <li><span class="ar-only">بوابات الدفع (PayPal / دفع عند الاستلام)</span><span class="en-only">Payment gateways (PayPal / COD)</span></li>
+          <li><span class="ar-only">موردو أدوات التحضير (Hario, Fellow...)</span><span class="en-only">Brewing gear suppliers (Hario, Fellow)</span></li>
+        </ul>
+      </div>
+      <div class="bmc-card">
+        <h3><span class="ar-only">الأنشطة الرئيسية</span><span class="en-only">Key Activities</span></h3>
+        <ul>
+          <li><span class="ar-only">انتقاء وتحميص المحاصيل</span><span class="en-only">Sourcing &amp; roasting curation</span></li>
+          <li><span class="ar-only">تطوير المتجر ومساعد AI</span><span class="en-only">Platform &amp; AI finder maintenance</span></li>
+          <li><span class="ar-only">التسويق الرقمي وتجهيز الطلبات</span><span class="en-only">Digital marketing &amp; fulfillment</span></li>
+          <li><span class="ar-only">خدمة العملاء وتطوير الكتالوج</span><span class="en-only">Customer support &amp; catalog updates</span></li>
+        </ul>
+      </div>
+      <div class="bmc-card highlight">
+        <h3><span class="ar-only">القيمة المقدّمة</span><span class="en-only">Value Proposition</span></h3>
+        <ul>
+          <li><span class="ar-only">قهوة مختصة منتقاة بهوية عربية فاخرة</span><span class="en-only">Curated specialty coffee with luxury identity</span></li>
+          <li><span class="ar-only">اختيار ذكي وسريع عبر AI بدون خبرة مسبقة</span><span class="en-only">Instant AI matching—no coffee expertise needed</span></li>
+          <li><span class="ar-only">توصيل سريع داخل الأردن (مجاني من 100 د.أ)</span><span class="en-only">Jordan delivery (free over 100 JOD)</span></li>
+          <li><span class="ar-only">شفافية الإيحاءات والأسعار والمقارنة</span><span class="en-only">Clear flavor notes, pricing &amp; comparisons</span></li>
+        </ul>
+      </div>
+      <div class="bmc-card">
+        <h3><span class="ar-only">علاقات العملاء</span><span class="en-only">Customer Relations</span></h3>
+        <ul>
+          <li><span class="ar-only">مستشار ذكي تفاعلي 24/7</span><span class="en-only">24/7 interactive AI assistant</span></li>
+          <li><span class="ar-only">كوبونات ترحيب ولاء (<code>MAZAAQ10</code>)</span><span class="en-only">Welcome &amp; loyalty coupons (<code>MAZAAQ10</code>)</span></li>
+          <li><span class="ar-only">حساب عميل لتتبع الطلبات والفواتير</span><span class="en-only">Customer accounts &amp; invoice history</span></li>
+        </ul>
+      </div>
+      <div class="bmc-card">
+        <h3><span class="ar-only">شرائح العملاء</span><span class="en-only">Customer Segments</span></h3>
+        <ul>
+          <li><span class="ar-only">محبو القهوة المختصة في المنزل</span><span class="en-only">Home specialty coffee brewers</span></li>
+          <li><span class="ar-only">موظفو المكاتب والشركات</span><span class="en-only">Offices &amp; corporate teams</span></li>
+          <li><span class="ar-only">المقاهي الصغيرة (B2B مستقبلاً)</span><span class="en-only">Small cafés (future B2B)</span></li>
+          <li><span class="ar-only">باحثو عن هدايا قهوة فاخرة</span><span class="en-only">Luxury coffee gift buyers</span></li>
+        </ul>
+      </div>
+      <div class="bmc-card span-2">
+        <h3><span class="ar-only">الموارد الرئيسية</span><span class="en-only">Key Resources</span></h3>
+        <ul>
+          <li><span class="ar-only">منصة nopCommerce 5.00 + قاعدة <code>MazaqStore</code></span><span class="en-only">nopCommerce 5.00 + <code>MazaqStore</code> SQL DB</span></li>
+          <li><span class="ar-only">نموذج AI محلي مجاني (<code>embeddinggemma:300m</code>)</span><span class="en-only">Free local AI model (<code>embeddinggemma:300m</code>)</span></li>
+          <li><span class="ar-only">الهوية البصرية (Espresso &amp; Copper) وصور المنتجات</span><span class="en-only">Espresso &amp; Copper brand identity &amp; imagery</span></li>
+        </ul>
+      </div>
+      <div class="bmc-card">
+        <h3><span class="ar-only">القنوات</span><span class="en-only">Channels</span></h3>
+        <ul>
+          <li><span class="ar-only">المتجر الإلكتروني</span><span class="en-only">E-commerce storefront</span></li>
+          <li><span class="ar-only">منصات التواصل الاجتماعي</span><span class="en-only">Social media campaigns</span></li>
+          <li><span class="ar-only">التسويق بالبحث وSEO</span><span class="en-only">Search engines &amp; SEO</span></li>
+        </ul>
+      </div>
+      <div class="bmc-card span-2 highlight">
+        <h3><span class="ar-only">هيكل التكاليف vs مصادر الإيرادات</span><span class="en-only">Cost Structure vs Revenue Streams</span></h3>
+        <ul>
+          <li><span class="ar-only"><strong>التكاليف:</strong> البن والتغليف، الاستضافة، التسويق، التوصيل.</span><span class="en-only"><strong>Costs:</strong> Beans, packaging, hosting, marketing, delivery.</span></li>
+          <li><span class="ar-only"><strong>الإيرادات:</strong> بيع مباشر B2C + أدوات التحضير + اشتراكات شهرية وتوريد B2B مستقبلاً.</span><span class="en-only"><strong>Revenue:</strong> Direct B2C sales + brewing gear + future subscriptions &amp; B2B.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Slide 6 -->
+  <section class="slide">
+    <span class="slide-tag"><span class="ar-only">05 · الإيرادات والعروض</span><span class="en-only">05 · Revenue &amp; Growth</span></span>
+    <h2><span class="ar-only">كيف يحقق المتجر الإيرادات وينمو؟</span><span class="en-only">Revenue Model &amp; Growth Drivers</span></h2>
+    <div class="grid-3" style="margin-bottom:18px">
+      <div class="card accent">
+        <h3><span class="ar-only">1. البيع المباشر (B2C)</span><span class="en-only">1. Direct Sales (B2C)</span></h3>
+        <p><span class="ar-only">بيع أكياس القهوة وأدوات التحضير ذات الهامش الربحي الأعلى مباشرة للمستهلك عبر المتجر الإلكتروني.</span><span class="en-only">Direct online sales of specialty beans and higher-margin brewing gear to consumers.</span></p>
+      </div>
+      <div class="card">
+        <h3><span class="ar-only">2. العروض والتوصيل</span><span class="en-only">2. Promotions &amp; Shipping</span></h3>
+        <p><span class="ar-only">كوبون <strong>MAZAAQ10</strong> (خصم 10%) وكوبون <strong>MAZAAQ5</strong> (خصم 5 د.أ) لرفع معدل التحويل. توصيل 3 د.أ ومجاني فوق 100 د.أ لزيادة قيمة السلة (AOV).</span><span class="en-only"><strong>MAZAAQ10</strong> (10% off) &amp; <strong>MAZAAQ5</strong> (5 JOD off) boost conversion. 3 JOD shipping (free from 100 JOD) increases AOV.</span></p>
+      </div>
+      <div class="card">
+        <h3><span class="ar-only">3. فرص التوسع (B2B &amp; Subscriptions)</span><span class="en-only">3. Expansion (B2B &amp; Subscriptions)</span></h3>
+        <p><span class="ar-only">اشتراكات قهوة شهرية للمنازل والمكاتب، وتوريد بالجملة للمقاهي، وباقات هدايا موسمية بهوية مَذاق.</span><span class="en-only">Monthly home/office coffee subscriptions, wholesale B2B supply, and seasonal gift boxes.</span></p>
+      </div>
+    </div>
+    <div class="card">
+      <h3><span class="ar-only">لماذا النموذج اقتصادي ومربح تقنيًا؟</span><span class="en-only">Why This Stack Protects Margins</span></h3>
+      <p><span class="ar-only">الاعتماد على <strong>nopCommerce</strong> (بدون رسوم اشتراك شهرية مثل Shopify) وعلى <strong>Ollama</strong> محليًا (بدون تكلفة API لكل رسالة ذكاء اصطناعي) يقلّص التكاليف التشغيلية الثابتة بشكل كبير ويحفظ هامش الربح.</span><span class="en-only">Using open-source <strong>nopCommerce</strong> (no monthly SaaS fees) and local <strong>Ollama</strong> (zero per-query AI API costs) keeps fixed overhead low and protects margins.</span></p>
+    </div>
+  </section>
+
+  <!-- Slide 7 -->
+  <section class="slide">
+    <span class="slide-tag"><span class="ar-only">06 · الميزة التنافسية</span><span class="en-only">06 · Competitive Edge</span></span>
+    <h2><span class="ar-only">كيف يعمل مستشار القهوة الذكي؟</span><span class="en-only">How the Local AI Coffee Finder Works</span></h2>
+    <div class="flow">
+      <div class="flow-step">
+        <div class="num">1</div>
+        <h4><span class="ar-only">وصف الزبون</span><span class="en-only">Customer Query</span></h4>
+        <p><span class="ar-only">يكتب ذوقه بالعربية أو الإنجليزية مع تحديد الميزانية والقسم (مثال: «قهوة فلتر فاكهية بحدود 15 دينار»).</span><span class="en-only">Types preferences in AR/EN with optional budget &amp; category (e.g. “fruity filter coffee under 15 JOD”).</span></p>
+      </div>
+      <div class="flow-step">
+        <div class="num">2</div>
+        <h4><span class="ar-only">جلب الكتالوج الفعلي</span><span class="en-only">Live Catalog Fetch</span></h4>
+        <p><span class="ar-only">يسحب الخادم المنتجات المنشورة والمتاحة من خدمات nopCommerce مباشرة.</span><span class="en-only">Server loads published, in-stock products directly from nopCommerce services.</span></p>
+      </div>
+      <div class="flow-step">
+        <div class="num">3</div>
+        <h4><span class="ar-only">التضمين الدلالي (AI)</span><span class="en-only">Neural Embeddings</span></h4>
+        <p><span class="ar-only">يحوّل نموذج <code>embeddinggemma:300m</code> النصوص إلى متجهات دلالية محليًا عبر Ollama.</span><span class="en-only"><code>embeddinggemma:300m</code> converts catalog &amp; query into 768-dim vectors via local Ollama.</span></p>
+      </div>
+      <div class="flow-step">
+        <div class="num">4</div>
+        <h4><span class="ar-only">التشابه والترشيح</span><span class="en-only">Similarity &amp; Match</span></h4>
+        <p><span class="ar-only">يحسب <code>cosine similarity</code> ويطبق حد السعر والقسم، ويعرض أقرب 3 منتجات حقيقية بروابطها وأسعارها.</span><span class="en-only">Computes <code>cosine similarity</code>, applies filters, and returns the top 3 real products &amp; prices.</span></p>
+      </div>
+    </div>
+    <div class="grid-2" style="margin-top:20px">
+      <div class="card">
+        <h3><span class="ar-only">بدون اختلاق بيانات</span><span class="en-only">Zero Hallucinations</span></h3>
+        <p><span class="ar-only">كل اسم وسعر وصورة ورابط تأتي مباشرة من قاعدة البيانات، ولا يختلق النموذج منتجات غير موجودة.</span><span class="en-only">Every name, price, image, and link comes straight from SQL Server—no fabricated products.</span></p>
+      </div>
+      <div class="card">
+        <h3><span class="ar-only">خصوصية وتكلفة صفر</span><span class="en-only">Private &amp; Zero API Cost</span></h3>
+        <p><span class="ar-only">تُعالج التفضيلات محليًا على جهاز المتجر (<code>127.0.0.1:11434</code>) بدون مفاتيح API أو اشتراكات مدفوعة.</span><span class="en-only">All queries stay local on <code>127.0.0.1:11434</code> with no API keys or recurring fees.</span></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="controls">
+  <div class="nav-btns">
+    <button id="prev" type="button">السابق ←</button>
+    <button id="next" type="button">→ التالي</button>
+  </div>
+  <div class="counter" id="counter">1 / 7</div>
+  <button class="print-btn" id="printBtn" type="button" onclick="window.print()">طباعة / PDF</button>
+</div>
+
+<script>
+  const html = document.documentElement;
+  const slides = [...document.querySelectorAll('.slide')];
+  let index = 0;
+  let lang = 'ar';
+  const bar = document.getElementById('bar');
+  const counter = document.getElementById('counter');
+  const prev = document.getElementById('prev');
+  const next = document.getElementById('next');
+  const langBtn = document.getElementById('langBtn');
+  const printBtn = document.getElementById('printBtn');
+
+  function updateLabels() {
+    if (lang === 'ar') {
+      html.lang = 'ar';
+      html.dir = 'rtl';
+      langBtn.textContent = 'English';
+      prev.textContent = 'السابق ←';
+      next.textContent = '→ التالي';
+      printBtn.textContent = 'طباعة / PDF';
+    } else {
+      html.lang = 'en';
+      html.dir = 'ltr';
+      langBtn.textContent = 'العربية';
+      prev.textContent = '← Previous';
+      next.textContent = 'Next →';
+      printBtn.textContent = 'Print / PDF';
+    }
+  }
+
+  function show(i) {
+    index = Math.max(0, Math.min(slides.length - 1, i));
+    slides.forEach((s, k) => s.classList.toggle('active', k === index));
+    bar.style.width = ((index + 1) / slides.length * 100) + '%';
+    counter.textContent = (index + 1) + ' / ' + slides.length;
+    prev.disabled = index === 0;
+    next.disabled = index === slides.length - 1;
+  }
+
+  langBtn.onclick = () => { lang = lang === 'ar' ? 'en' : 'ar'; updateLabels(); };
+  prev.onclick = () => show(index - 1);
+  next.onclick = () => show(index + 1);
+  document.addEventListener('keydown', e => {
+    const forward = lang === 'ar' ? 'ArrowLeft' : 'ArrowRight';
+    const backward = lang === 'ar' ? 'ArrowRight' : 'ArrowLeft';
+    if (e.key === forward || e.key === 'ArrowDown' || e.key === ' ') show(index + 1);
+    if (e.key === backward || e.key === 'ArrowUp') show(index - 1);
+    if (e.key === 'Home') show(0);
+    if (e.key === 'End') show(slides.length - 1);
+  });
+
+  updateLabels();
+  show(0);
+</script>
+</body>
+</html>
