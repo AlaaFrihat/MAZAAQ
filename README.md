@@ -42,7 +42,6 @@ A bilingual (**Arabic RTL / English LTR**) specialty coffee e-commerce store bui
    ```powershell
    git clone https://github.com/AlaaFrihat/MAZAAQ.git
    cd MAZAAQ
-   ./Setup-Abaq.ps1
    ```
 
 2. **Install database:**
